@@ -1,0 +1,6755 @@
+{
+  "generatedAt": "2026-12-31T06:35:40.219Z",
+  "source": "arsip sumber v2.4.8 (lokal, tidak disertakan)",
+  "note": "Perintah bot lama selalu menang. Hanya plugin aktif yang disimpan. NSFW hanya dimuat bila MIGRASI_NSFW=true.",
+  "summary": {
+    "totalEntries": 474,
+    "active": 474,
+    "disabled": 0,
+    "nsfw": 2,
+    "copiedPlugins": 474,
+    "scraperCount": 36,
+    "dataFiles": 34,
+    "skipped": 0,
+    "categories": {
+      "ai": 31,
+      "anime": 3,
+      "berita": 2,
+      "canvas": 9,
+      "cecan": 1,
+      "cek": 47,
+      "clan": 9,
+      "converter": 1,
+      "download": 12,
+      "downloader": 3,
+      "economy": 1,
+      "fun": 33,
+      "game": 40,
+      "games": 9,
+      "group": 18,
+      "image": 1,
+      "info": 12,
+      "information": 1,
+      "main": 4,
+      "maker": 3,
+      "media": 1,
+      "musik": 1,
+      "other": 1,
+      "owner": 50,
+      "random": 8,
+      "religi": 1,
+      "rpg": 67,
+      "search": 22,
+      "stalker": 6,
+      "sticker": 5,
+      "tools": 55,
+      "tts": 5,
+      "user": 12
+    }
+  },
+  "plugins": [
+    {
+      "file": "plugins/ai/ai4chat.js",
+      "category": "ai",
+      "name": "ai4chat",
+      "alias": [],
+      "description": "Chat dengan AI",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/ai/ainsfw.js",
+      "category": "ai",
+      "name": "ainsfw",
+      "alias": [
+        "nsfwai",
+        "aiimage18"
+      ],
+      "description": "Generate AI image (NSFW - 18+)",
+      "ownerOnly": true,
+      "nsfw": true,
+      "disabled": false,
+      "reason": "NSFW; aktif hanya dengan MIGRASI_NSFW=true"
+    },
+    {
+      "file": "plugins/ai/bugalert.js",
+      "category": "ai",
+      "name": "bugalert",
+      "alias": [
+        "alertbug"
+      ],
+      "description": "Plugin untuk mengirimkan pemberitahuan bug",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/ai/claudehaiku.js",
+      "category": "ai",
+      "name": "claudehaiku",
+      "alias": [
+        "claude",
+        "haiku",
+        "chiku"
+      ],
+      "description": "Chat dengan Claude Haiku 4.5 via OverChat",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/ai/deepseek.js",
+      "category": "ai",
+      "name": "deepseek",
+      "alias": [
+        "ds",
+        "dsv4",
+        "deepthink"
+      ],
+      "description": "Chat dengan DeepSeek V4 (thinking/reasoning)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/ai/dolphin.js",
+      "category": "ai",
+      "name": "dolphin",
+      "alias": [
+        "dolphinai",
+        "dphn"
+      ],
+      "description": "Chat dengan Dolphin AI (24B Model)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/ai/dpsteai.js",
+      "category": "ai",
+      "name": "dpsteai",
+      "alias": [
+        "dpste",
+        "dipasteai"
+      ],
+      "description": "Chat dengan AI dari dipastebin.web.id (mendukung session per-user)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/ai/feelbetter.js",
+      "category": "ai",
+      "name": "feelbetter",
+      "alias": [
+        "fb",
+        "feelbetterbot",
+        "healing"
+      ],
+      "description": "Chat dengan FeelBetterBot — AI yang siap mendengarkan tanpa menghakimi",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/ai/gita.js",
+      "category": "ai",
+      "name": "gita",
+      "alias": [
+        "gitagpt",
+        "bhagavadgita"
+      ],
+      "description": "Chat dengan Gita GPT (Bhagavad Gita AI)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/ai/gpt5.js",
+      "category": "ai",
+      "name": "gpt5",
+      "alias": [
+        "gpt5nano",
+        "gpt41",
+        "ai"
+      ],
+      "description": "Chat dengan GPT-4.1 Nano via OverChat",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/ai/bot-ai.js",
+      "category": "ai",
+      "name": "bot-ai",
+      "alias": [
+        "botai",
+        "bot"
+      ],
+      "description": "Chat dengan Bot AI — Asisten bot cerdas",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/ai/jokowi-ai.js",
+      "category": "ai",
+      "name": "jokowi-ai",
+      "alias": [
+        "jokowiai",
+        "jokowi",
+        "pakjokowi"
+      ],
+      "description": "Chat dengan Pak Jokowi — Pria Solo",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/ai/kobo-ai.js",
+      "category": "ai",
+      "name": "kobo-ai",
+      "alias": [
+        "koboai",
+        "kobo"
+      ],
+      "description": "Chat dengan Kobo Kanaeru — VTuber Hololive ID",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/ai/musicmaker.js",
+      "category": "ai",
+      "name": "musicmaker",
+      "alias": [
+        "bikinlagu",
+        "suno"
+      ],
+      "description": "Membuat musik atau lagu menggunakan AI dari teks (prompt)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/ai/muslimai.js",
+      "category": "ai",
+      "name": "muslimai",
+      "alias": [
+        "islamai",
+        "quranai"
+      ],
+      "description": "AI untuk bertanya tentang Islam dan Al-Quran",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/ai/prabowo-ai.js",
+      "category": "ai",
+      "name": "prabowo-ai",
+      "alias": [
+        "prabowoi",
+        "prabowo",
+        "pakprabowo"
+      ],
+      "description": "Chat dengan Pak Prabowo — Pria Sawit",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/ai/quilbot.js",
+      "category": "ai",
+      "name": "quilbot",
+      "alias": [
+        "quillbot",
+        "parafrase"
+      ],
+      "description": "AI Quillbot untuk menulis ulang atau menyempurnakan kalimat",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/ai/qwen3.js",
+      "category": "ai",
+      "name": "qwen3",
+      "alias": [
+        "qwen",
+        "qw3"
+      ],
+      "description": "Chat dengan Qwen3 80B via OverChat",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/ai/simi.js",
+      "category": "ai",
+      "name": "simi",
+      "alias": [
+        "simisimi"
+      ],
+      "description": "Ngobrol santai bareng SimiSimi",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/ai/sologo.js",
+      "category": "ai",
+      "name": "sologo",
+      "alias": [
+        "ailogo",
+        "bikinlogo"
+      ],
+      "description": "Membuat logo menggunakan AI dari teks (prompt)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/ai/text2img2.js",
+      "category": "ai",
+      "name": "text2img2",
+      "alias": [
+        "t2i2",
+        "genimg"
+      ],
+      "description": "Generate image from text using AI",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/ai/toalbino.js",
+      "category": "ai",
+      "name": "toalbino",
+      "alias": [
+        "albino",
+        "albinostyle"
+      ],
+      "description": "Ubah gambar ke style Albino",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/ai/toemotebatu.js",
+      "category": "ai",
+      "name": "toemotebatu",
+      "alias": [
+        "emotebatu",
+        "moai",
+        "tomoai"
+      ],
+      "description": "Ubah gambar ke emote batu 🗿",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/ai/tofigure.js",
+      "category": "ai",
+      "name": "tofigure",
+      "alias": [
+        "figure",
+        "figurestyle"
+      ],
+      "description": "Ubah gambar ke style Figure/Action",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/ai/tofigurev2.js",
+      "category": "ai",
+      "name": "tofigurev2",
+      "alias": [
+        "figurev2",
+        "figure2"
+      ],
+      "description": "Ubah gambar ke style Figure v2",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/ai/toghibli.js",
+      "category": "ai",
+      "name": "toghibli",
+      "alias": [
+        "ghiblistyle"
+      ],
+      "description": "Ubah gambar ke style Ghibli",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/ai/tohijab.js",
+      "category": "ai",
+      "name": "tohijab",
+      "alias": [
+        "hijab",
+        "hijabstyle",
+        "addhijab"
+      ],
+      "description": "Tambahkan hijab ke gambar",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/ai/tojapanese.js",
+      "category": "ai",
+      "name": "tojapanese",
+      "alias": [
+        "japanese",
+        "japanesestyle"
+      ],
+      "description": "Ubah gambar ke style Japanese",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/ai/tomekah.js",
+      "category": "ai",
+      "name": "tomekah",
+      "alias": [
+        "mekah",
+        "mecca",
+        "tomecca"
+      ],
+      "description": "Ubah background gambar ke Mekah",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/ai/txt2img2.js",
+      "category": "ai",
+      "name": "txt2img2",
+      "alias": [
+        "imggen2"
+      ],
+      "description": "Buat gambar dari teks pakai Flux Klein 4B",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/ai/waguri-ai.js",
+      "category": "ai",
+      "name": "waguri-ai",
+      "alias": [
+        "waguriai",
+        "waguri"
+      ],
+      "description": "Chat dengan Waguri-san — Gadis pemalu yang lupa kacamata",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/anime/jadwalanime.js",
+      "category": "anime",
+      "name": "jadwalanime",
+      "alias": [
+        "animeschedule",
+        "animetayang"
+      ],
+      "description": "Lihat jadwal tayang anime minggu ini",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/anime/mywaifu.js",
+      "category": "anime",
+      "name": "mywaifu",
+      "alias": [
+        "waifuim",
+        "waifu",
+        "waifus"
+      ],
+      "description": "Mencari sekumpulan gambar waifu (SFW / NSFW) menggunakan API Waifu.im.",
+      "ownerOnly": true,
+      "nsfw": true,
+      "disabled": false,
+      "reason": "NSFW; aktif hanya dengan MIGRASI_NSFW=true"
+    },
+    {
+      "file": "plugins/anime/topanime.js",
+      "category": "anime",
+      "name": "topanime",
+      "alias": [
+        "top-anime",
+        "waifutop"
+      ],
+      "description": "Melihat daftar karakter anime / waifu terpopuler",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/berita/ffnews.js",
+      "category": "berita",
+      "name": "ffnews",
+      "alias": [
+        "beritaff",
+        "freefirenews"
+      ],
+      "description": "Berita terbaru Free Fire dari Garena",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/berita/mlbbnews.js",
+      "category": "berita",
+      "name": "mlbbnews",
+      "alias": [
+        "beritaml",
+        "mobilelegendsnews"
+      ],
+      "description": "Berita terbaru Mobile Legends: Bang Bang",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/canvas/applemusic-canvas.js",
+      "category": "canvas",
+      "name": "applemusic-canvas",
+      "alias": [
+        "applemusic",
+        "applecanvas"
+      ],
+      "description": "Buat gambar pemutar Apple Music dari foto",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/canvas/balogo.js",
+      "category": "canvas",
+      "name": "balogo",
+      "alias": [
+        "bluearchivelogo",
+        "ba"
+      ],
+      "description": "Membuat logo Blue Archive style",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/canvas/fakeff2.js",
+      "category": "canvas",
+      "name": "fakeff2",
+      "alias": [],
+      "description": "Bikin gambar banner Fake FF (Solo 2)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/canvas/fakeovo.js",
+      "category": "canvas",
+      "name": "fakeovo",
+      "alias": [
+        "fake-ovo"
+      ],
+      "description": "Membuat canvas fake ovo",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/canvas/gura.js",
+      "category": "canvas",
+      "name": "gura",
+      "alias": [
+        "gawr"
+      ],
+      "description": "Apply efek Gawr Gura ke gambar",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/canvas/igc.js",
+      "category": "canvas",
+      "name": "igc",
+      "alias": [
+        "igchat",
+        "instagramchat"
+      ],
+      "description": "Membuat gambar info grup iPhone style",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/canvas/iqcv2.js",
+      "category": "canvas",
+      "name": "iqcv2",
+      "alias": [
+        "iqchatv2",
+        "iphonechatv2"
+      ],
+      "description": "Membuat gambar chat iPhone style v2",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/canvas/profileig.js",
+      "category": "canvas",
+      "name": "profileig",
+      "alias": [
+        "igprofile"
+      ],
+      "description": "Membuat canvas profile instagram",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/canvas/tiktokchat.js",
+      "category": "canvas",
+      "name": "tiktokchat",
+      "alias": [
+        "tiktok-chat",
+        "ttchat"
+      ],
+      "description": "Membuat fake chat TikTok dari avatar kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cecan/cecan.js",
+      "category": "cecan",
+      "name": "cecan",
+      "alias": [
+        "cewek",
+        "girl",
+        "nona"
+      ],
+      "description": "Foto cecan random dari berbagai negara Asia",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cekbaik.js",
+      "category": "cek",
+      "name": "cekbaik",
+      "alias": [
+        "baik",
+        "kind"
+      ],
+      "description": "Cek seberapa baik kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cekberat.js",
+      "category": "cek",
+      "name": "cekberat",
+      "alias": [
+        "berat",
+        "weight"
+      ],
+      "description": "Cek berat badan random",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cekbucin.js",
+      "category": "cek",
+      "name": "cekbucin",
+      "alias": [
+        "bucin"
+      ],
+      "description": "Cek seberapa bucin kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cekcantik.js",
+      "category": "cek",
+      "name": "cekcantik",
+      "alias": [
+        "cantik",
+        "beautiful"
+      ],
+      "description": "Cek seberapa cantik kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cekcreative.js",
+      "category": "cek",
+      "name": "cekcreative",
+      "alias": [
+        "creative",
+        "kreatif"
+      ],
+      "description": "Cek tingkat kreativitas kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cekcupu.js",
+      "category": "cek",
+      "name": "cekcupu",
+      "alias": [
+        "cupu",
+        "noob"
+      ],
+      "description": "Cek tingkat kecupuan kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cekfemboy.js",
+      "category": "cek",
+      "name": "cekfemboy",
+      "alias": [
+        "femboy"
+      ],
+      "description": "Cek seberapa femboy kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cekgabut.js",
+      "category": "cek",
+      "name": "cekgabut",
+      "alias": [
+        "gabut",
+        "bored"
+      ],
+      "description": "Cek tingkat keGabutan kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cekgacha.js",
+      "category": "cek",
+      "name": "cekgacha",
+      "alias": [
+        "gacha",
+        "luck"
+      ],
+      "description": "Cek hoki gacha kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cekgamer.js",
+      "category": "cek",
+      "name": "cekgamer",
+      "alias": [
+        "gamer",
+        "pro"
+      ],
+      "description": "Cek seberapa pro gamer kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cekganteng.js",
+      "category": "cek",
+      "name": "cekganteng",
+      "alias": [
+        "ganteng",
+        "handsome"
+      ],
+      "description": "Cek seberapa ganteng kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cekgila.js",
+      "category": "cek",
+      "name": "cekgila",
+      "alias": [
+        "gila",
+        "crazy"
+      ],
+      "description": "Cek seberapa gila kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cekhoki.js",
+      "category": "cek",
+      "name": "cekhoki",
+      "alias": [
+        "hoki",
+        "lucky"
+      ],
+      "description": "Cek seberapa hoki kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cekimut.js",
+      "category": "cek",
+      "name": "cekimut",
+      "alias": [
+        "imut",
+        "cute"
+      ],
+      "description": "Cek seberapa imut kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cekintrovert.js",
+      "category": "cek",
+      "name": "cekintrovert",
+      "alias": [
+        "introvert"
+      ],
+      "description": "Cek tingkat introvert kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cekjahat.js",
+      "category": "cek",
+      "name": "cekjahat",
+      "alias": [
+        "jahat",
+        "evil"
+      ],
+      "description": "Cek seberapa jahat kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cekjomblo.js",
+      "category": "cek",
+      "name": "cekjomblo",
+      "alias": [
+        "jomblo",
+        "single"
+      ],
+      "description": "Cek tingkat kejombloan kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cekkarma.js",
+      "category": "cek",
+      "name": "cekkarma",
+      "alias": [
+        "karma"
+      ],
+      "description": "Cek tingkat karma kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cekkaya.js",
+      "category": "cek",
+      "name": "cekkaya",
+      "alias": [
+        "kaya",
+        "rich"
+      ],
+      "description": "Cek seberapa kaya kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cekkece.js",
+      "category": "cek",
+      "name": "cekkece",
+      "alias": [
+        "kece",
+        "cool"
+      ],
+      "description": "Cek seberapa kece kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cekkepribadian.js",
+      "category": "cek",
+      "name": "cekkepribadian",
+      "alias": [
+        "kepribadian",
+        "personality"
+      ],
+      "description": "Cek kepribadian kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cekkpopers.js",
+      "category": "cek",
+      "name": "cekkpopers",
+      "alias": [
+        "kpopers",
+        "kpop"
+      ],
+      "description": "Cek tingkat kpopers kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/ceklapar.js",
+      "category": "cek",
+      "name": "ceklapar",
+      "alias": [
+        "lapar",
+        "hungry"
+      ],
+      "description": "Cek tingkat kelaparan kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cekmalas.js",
+      "category": "cek",
+      "name": "cekmalas",
+      "alias": [
+        "malas",
+        "lazy"
+      ],
+      "description": "Cek seberapa malas kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cekmesum.js",
+      "category": "cek",
+      "name": "cekmesum",
+      "alias": [
+        "mesum"
+      ],
+      "description": "Cek seberapa mesum kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cekngantuk.js",
+      "category": "cek",
+      "name": "cekngantuk",
+      "alias": [
+        "ngantuk",
+        "sleepy"
+      ],
+      "description": "Cek tingkat ngantuk kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cekotaku.js",
+      "category": "cek",
+      "name": "cekotaku",
+      "alias": [
+        "otaku"
+      ],
+      "description": "Cek tingkat otaku kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cekoverpower.js",
+      "category": "cek",
+      "name": "cekoverpower",
+      "alias": [
+        "overpower",
+        "op"
+      ],
+      "description": "Cek tingkat overpower kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cekowner.js",
+      "category": "cek",
+      "name": "cekowner",
+      "alias": [
+        "ownerinfo"
+      ],
+      "description": "Cek apakah user adalah owner bot",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cekpartner.js",
+      "category": "cek",
+      "name": "cekpartner",
+      "alias": [
+        "partnerinfo"
+      ],
+      "description": "Cek detail status partner user",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cekpelit.js",
+      "category": "cek",
+      "name": "cekpelit",
+      "alias": [
+        "pelit",
+        "kikir"
+      ],
+      "description": "Cek seberapa pelit kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cekpintar.js",
+      "category": "cek",
+      "name": "cekpintar",
+      "alias": [
+        "pintar",
+        "iq",
+        "smart"
+      ],
+      "description": "Cek seberapa pintar kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cekprem.js",
+      "category": "cek",
+      "name": "cekprem",
+      "alias": [
+        "cekpremium",
+        "preminfo",
+        "cekvip"
+      ],
+      "description": "Cek detail status premium/VIP user",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cekprocastinator.js",
+      "category": "cek",
+      "name": "cekprocastinator",
+      "alias": [
+        "procrastinator",
+        "nunda"
+      ],
+      "description": "Cek tingkat suka menunda",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cekpsikopat.js",
+      "category": "cek",
+      "name": "cekpsikopat",
+      "alias": [
+        "psikopat",
+        "psycho"
+      ],
+      "description": "Cek seberapa psikopat kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cekrezeki.js",
+      "category": "cek",
+      "name": "cekrezeki",
+      "alias": [
+        "rezeki",
+        "fortune"
+      ],
+      "description": "Cek tingkat rezeki kamu hari ini",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/ceksabar.js",
+      "category": "cek",
+      "name": "ceksabar",
+      "alias": [
+        "sabar",
+        "patience"
+      ],
+      "description": "Cek tingkat kesabaran kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/ceksetia.js",
+      "category": "cek",
+      "name": "ceksetia",
+      "alias": [
+        "setia",
+        "loyal"
+      ],
+      "description": "Cek tingkat kesetiaan kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/ceksexy.js",
+      "category": "cek",
+      "name": "ceksexy",
+      "alias": [
+        "sexy",
+        "hot"
+      ],
+      "description": "Cek seberapa sexy kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/ceksial.js",
+      "category": "cek",
+      "name": "ceksial",
+      "alias": [
+        "sial",
+        "apes"
+      ],
+      "description": "Cek seberapa sial kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/ceksisaumur.js",
+      "category": "cek",
+      "name": "ceksisaumur",
+      "alias": [
+        "sisaumur",
+        "umur"
+      ],
+      "description": "Cek sisa umur kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/ceksocmed.js",
+      "category": "cek",
+      "name": "ceksocmed",
+      "alias": [
+        "sosmed",
+        "medsos"
+      ],
+      "description": "Cek tingkat kecanduan sosmed",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cektinggi.js",
+      "category": "cek",
+      "name": "cektinggi",
+      "alias": [
+        "tinggi",
+        "tall"
+      ],
+      "description": "Cek tinggi badan random",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cektsundere.js",
+      "category": "cek",
+      "name": "cektsundere",
+      "alias": [
+        "tsundere"
+      ],
+      "description": "Cek tingkat tsundere kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cekumur.js",
+      "category": "cek",
+      "name": "cekumur",
+      "alias": [
+        "age"
+      ],
+      "description": "Cek umur mental kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cekwibu.js",
+      "category": "cek",
+      "name": "cekwibu",
+      "alias": [
+        "wibu",
+        "weeb"
+      ],
+      "description": "Cek seberapa wibu kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/cek/cekyandere.js",
+      "category": "cek",
+      "name": "cekyandere",
+      "alias": [
+        "yandere"
+      ],
+      "description": "Cek tingkat yandere kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/clan/clancreate.js",
+      "category": "clan",
+      "name": "clancreate",
+      "alias": [
+        "createclan",
+        "guildcreate"
+      ],
+      "description": "Buat clan baru",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/clan/claninfo.js",
+      "category": "clan",
+      "name": "claninfo",
+      "alias": [
+        "infoclan",
+        "myclan",
+        "guildinfo"
+      ],
+      "description": "Lihat info clan",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/clan/claninvite.js",
+      "category": "clan",
+      "name": "claninvite",
+      "alias": [
+        "inviteclan"
+      ],
+      "description": "Invite & langsung tambahkan user ke clan",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/clan/clanjoin.js",
+      "category": "clan",
+      "name": "clanjoin",
+      "alias": [
+        "joinclan",
+        "guildjoin"
+      ],
+      "description": "Gabung ke clan",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/clan/clankick.js",
+      "category": "clan",
+      "name": "clankick",
+      "alias": [
+        "kickclan"
+      ],
+      "description": "Kick member dari clan (leader only)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/clan/clanleaderboard.js",
+      "category": "clan",
+      "name": "clanleaderboard",
+      "alias": [
+        "clanlb",
+        "topclan",
+        "guildrank"
+      ],
+      "description": "Lihat ranking clan",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/clan/clanleave.js",
+      "category": "clan",
+      "name": "clanleave",
+      "alias": [
+        "leaveclan",
+        "guildleave"
+      ],
+      "description": "Keluar dari clan",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/clan/clanmembers.js",
+      "category": "clan",
+      "name": "clanmembers",
+      "alias": [
+        "clanmember",
+        "guildmembers"
+      ],
+      "description": "Lihat daftar member clan",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/clan/clanwar.js",
+      "category": "clan",
+      "name": "clanwar",
+      "alias": [
+        "war",
+        "guildwar"
+      ],
+      "description": "War melawan clan lain",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/converter/tokvid.js",
+      "category": "converter",
+      "name": "tokvid",
+      "alias": [
+        "imagetovideo",
+        "phototovideo",
+        "itv"
+      ],
+      "description": "Gabungkan foto dan lagu menjadi video",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/download/aio.js",
+      "category": "download",
+      "name": "aio",
+      "alias": [
+        "allinone",
+        "download",
+        "dl",
+        "tiktok"
+      ],
+      "description": "All in one downloader (IG, TikTok, FB, Twitter, YouTube, Pinterest, CapCut, dll)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/download/dailymotiondl.js",
+      "category": "download",
+      "name": "dailymotiondl",
+      "alias": [
+        "dailymotion",
+        "dmdl"
+      ],
+      "description": "Download video dari Dailymotion",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/download/douyindl.js",
+      "category": "download",
+      "name": "douyindl",
+      "alias": [
+        "douyin",
+        "dydl"
+      ],
+      "description": "Download video/audio dari Douyin (TikTok China)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/download/facebookdl.js",
+      "category": "download",
+      "name": "facebookdl",
+      "alias": [
+        "fbdown",
+        "facebook",
+        "fbdl"
+      ],
+      "description": "Download video Facebook",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/download/githubdl.js",
+      "category": "download",
+      "name": "githubdl",
+      "alias": [
+        "gitdl",
+        "gitclone",
+        "repodownload"
+      ],
+      "description": "Download repository GitHub sebagai ZIP",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/download/likeedl.js",
+      "category": "download",
+      "name": "likeedl",
+      "alias": [
+        "lkdl",
+        "likee",
+        "lk"
+      ],
+      "description": "Download video Likee",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/download/pindl.js",
+      "category": "download",
+      "name": "pindl",
+      "alias": [
+        "pinterestdl",
+        "pindownload",
+        "pintdl"
+      ],
+      "description": "Download gambar/video dari Pinterest",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/download/rednotedl.js",
+      "category": "download",
+      "name": "rednotedl",
+      "alias": [
+        "rednote",
+        "xhsdl",
+        "xiaohongshu"
+      ],
+      "description": "Download video/foto dari RedNote (XiaoHongShu)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/download/spotifydl.js",
+      "category": "download",
+      "name": "spotifydl",
+      "alias": [
+        "spdl",
+        "spotify-dl",
+        "spotdl"
+      ],
+      "description": "Unduh lagu favoritmu langsung dari Spotify tanpa ribet!",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/download/terabox.js",
+      "category": "download",
+      "name": "terabox",
+      "alias": [
+        "tb",
+        "tera",
+        "teraboxdl",
+        "tbdl"
+      ],
+      "description": "Download video/file dari TeraBox",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/download/unduhmedia.js",
+      "category": "download",
+      "name": "unduhmedia",
+      "alias": [
+        "udm"
+      ],
+      "description": "Download media TikTok, Instagram, Threads, Spotify, X, Pinterest, Facebook, SoundCloud",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/download/ytmp4.js",
+      "category": "download",
+      "name": "ytmp4",
+      "alias": [
+        "youtubemp4",
+        "ytvideo"
+      ],
+      "description": "Download video YouTube",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/downloader/pinterest.js",
+      "category": "downloader",
+      "name": "pinterest",
+      "alias": [
+        "pindown",
+        "pinsearch"
+      ],
+      "description": "Download atau search gambar dari Pinterest",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/downloader/play2.js",
+      "category": "downloader",
+      "name": "play2",
+      "alias": [
+        "ytplay2",
+        "music2"
+      ],
+      "description": "Putar lagu YT Music dengan pemutar HTML interaktif & lirik tersinkronisasi pintar",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/downloader/tiktokslide.js",
+      "category": "downloader",
+      "name": "tiktokslide",
+      "alias": [
+        "tts",
+        "ttslide",
+        "slidetok"
+      ],
+      "description": "Download TikTok slide/foto",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/economy/fish.js",
+      "category": "economy",
+      "name": "fish",
+      "alias": [
+        "mancing",
+        "fishing",
+        "pancing"
+      ],
+      "description": "Mancing untuk mendapatkan ikan dan koin",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/fun/akankah.js",
+      "category": "fun",
+      "name": "akankah",
+      "alias": [
+        "akan",
+        "will"
+      ],
+      "description": "Tanya bot akankah sesuatu terjadi",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/fun/apakah.js",
+      "category": "fun",
+      "name": "apakah",
+      "alias": [
+        "apa"
+      ],
+      "description": "Tanya bot apakah sesuatu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/fun/bagaimana.js",
+      "category": "fun",
+      "name": "bagaimana",
+      "alias": [
+        "gimana",
+        "how"
+      ],
+      "description": "Tanya bot bagaimana sesuatu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/fun/berapa.js",
+      "category": "fun",
+      "name": "berapa",
+      "alias": [
+        "howmuch",
+        "howmany"
+      ],
+      "description": "Tanya bot berapa sesuatu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/fun/bisakah.js",
+      "category": "fun",
+      "name": "bisakah",
+      "alias": [
+        "bisa"
+      ],
+      "description": "Tanya bot bisakah sesuatu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/fun/cekpacar.js",
+      "category": "fun",
+      "name": "cekpacar",
+      "alias": [
+        "pacar",
+        "pasangan",
+        "gebetan"
+      ],
+      "description": "Cek status hubungan seseorang",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/fun/coba.js",
+      "category": "fun",
+      "name": "coba",
+      "alias": [
+        "try"
+      ],
+      "description": "Coba tanyakan sesuatu ke bot",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/fun/confess.js",
+      "category": "fun",
+      "name": "confess",
+      "alias": [
+        "confession",
+        "menfess",
+        "anonim"
+      ],
+      "description": "Kirim pesan anonim ke seseorang",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/fun/couple.js",
+      "category": "fun",
+      "name": "couple",
+      "alias": [
+        "jodoh"
+      ],
+      "description": "Pasangkan 2 member random di group",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/fun/dare.js",
+      "category": "fun",
+      "name": "dare",
+      "alias": [
+        "dareq",
+        "tantang"
+      ],
+      "description": "Random tantangan dare",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/fun/dimana.js",
+      "category": "fun",
+      "name": "dimana",
+      "alias": [
+        "where",
+        "mana"
+      ],
+      "description": "Tanya bot dimana sesuatu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/fun/fakemsg.js",
+      "category": "fun",
+      "name": "fakemsg",
+      "alias": [
+        "fakereply",
+        "fq",
+        "fakequote"
+      ],
+      "description": "Kirim pesan dengan tampilan quote/reply dari nomor & teks palsu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/fun/fakta.js",
+      "category": "fun",
+      "name": "fakta",
+      "alias": [
+        "randomfakta",
+        "fact"
+      ],
+      "description": "Kirim fakta random",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/fun/gay.js",
+      "category": "fun",
+      "name": "gay",
+      "alias": [
+        "howgay"
+      ],
+      "description": "Menunjuk member paling gay di grup",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/fun/haruskah.js",
+      "category": "fun",
+      "name": "haruskah",
+      "alias": [
+        "harus",
+        "should"
+      ],
+      "description": "Tanya bot haruskah sesuatu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/fun/kapan.js",
+      "category": "fun",
+      "name": "kapan",
+      "alias": [
+        "when"
+      ],
+      "description": "Tanya bot kapan sesuatu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/fun/mengapa.js",
+      "category": "fun",
+      "name": "mengapa",
+      "alias": [
+        "kenapa",
+        "why"
+      ],
+      "description": "Tanya bot mengapa sesuatu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/fun/mimpi.js",
+      "category": "fun",
+      "name": "mimpi",
+      "alias": [
+        "dream",
+        "dreamworld"
+      ],
+      "description": "Jelajahi dunia mimpimu berdasarkan nama",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/fun/ngising.js",
+      "category": "fun",
+      "name": "ngising",
+      "alias": [
+        "ngeden",
+        "boker",
+        "pup"
+      ],
+      "description": "Cek status ngising receh kamu hari ini",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/fun/papayang.js",
+      "category": "fun",
+      "name": "papayang",
+      "alias": [
+        "papa",
+        "papay"
+      ],
+      "description": "Gambar papayang random",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/fun/putus.js",
+      "category": "fun",
+      "name": "putus",
+      "alias": [
+        "breakup",
+        "cerai"
+      ],
+      "description": "Memutuskan hubungan dengan pasangan",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/fun/rate.js",
+      "category": "fun",
+      "name": "rate",
+      "alias": [
+        "nilai",
+        "rating"
+      ],
+      "description": "Minta bot memberi rating sesuatu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/fun/renungan.js",
+      "category": "fun",
+      "name": "renungan",
+      "alias": [
+        "motivasi",
+        "mutiara"
+      ],
+      "description": "Random gambar renungan/motivasi",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/fun/roast.js",
+      "category": "fun",
+      "name": "roast",
+      "alias": [
+        "bully",
+        "hina",
+        "ejek"
+      ],
+      "description": "Roast seseorang tanpa filter",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/fun/sertifikat2.js",
+      "category": "fun",
+      "name": "sertifikat2",
+      "alias": [
+        "sertif2",
+        "sertifikattolol2",
+        "sertolol2"
+      ],
+      "description": "Generate sertifikat tolol dengan nama kustom",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/fun/soulmatch.js",
+      "category": "fun",
+      "name": "soulmatch",
+      "alias": [],
+      "description": "Cek kecocokan jiwa dengan seseorang",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/fun/stickerly.js",
+      "category": "fun",
+      "name": "stickerly",
+      "alias": [
+        "randomsticker",
+        "stickerrandom"
+      ],
+      "description": "Kirim sticker random dari Sticker.ly",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/fun/sulap.js",
+      "category": "fun",
+      "name": "sulap",
+      "alias": [
+        "magic",
+        "magictrick"
+      ],
+      "description": "Pertunjukan sulap - kick member secara dramatis",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/fun/tembak.js",
+      "category": "fun",
+      "name": "tembak",
+      "alias": [
+        "nembak",
+        "propose"
+      ],
+      "description": "Menembak seseorang untuk pacaran",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/fun/terima.js",
+      "category": "fun",
+      "name": "terima",
+      "alias": [
+        "accept",
+        "yes"
+      ],
+      "description": "Menerima tembakan dari seseorang",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/fun/tolak.js",
+      "category": "fun",
+      "name": "tolak",
+      "alias": [
+        "reject",
+        "no",
+        "gaktau"
+      ],
+      "description": "Menolak tembakan dari seseorang",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/fun/top.js",
+      "category": "fun",
+      "name": "top",
+      "alias": [
+        "top5",
+        "toplist"
+      ],
+      "description": "Random top 5 member untuk kategori tertentu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/fun/truth.js",
+      "category": "fun",
+      "name": "truth",
+      "alias": [
+        "truthq"
+      ],
+      "description": "Random pertanyaan truth",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/1v1.js",
+      "category": "game",
+      "name": "1v1",
+      "alias": [
+        "tantang1v1"
+      ],
+      "description": "Tantang player lain duel 1v1 CS Elite Free Fire",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/allgame.js",
+      "category": "game",
+      "name": "allgame",
+      "alias": [
+        "games"
+      ],
+      "description": "Mainkan kumpulan mini-games interaktif HTML (Dino, Tic Tac Toe, Doom)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/asahotak.js",
+      "category": "game",
+      "name": "asahotak",
+      "alias": [
+        "asah",
+        "quiz"
+      ],
+      "description": "Game asah otak - tebak jawaban",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/blockblast.js",
+      "category": "game",
+      "name": "blockblast",
+      "alias": [
+        "blockgame",
+        "blockpuzzle",
+        "block"
+      ],
+      "description": "Main game Block Blast Mini interaktif langsung di WhatsApp!",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/caklontong.js",
+      "category": "game",
+      "name": "caklontong",
+      "alias": [
+        "cak",
+        "lontong"
+      ],
+      "description": "Game cak lontong - jawaban receh",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/catur.js",
+      "category": "game",
+      "name": "catur",
+      "alias": [
+        "chess",
+        "caturai"
+      ],
+      "description": "catur HTML: lawan AI (mudah/sulit/ekstrem) atau 2 pemain",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/dungeon.js",
+      "category": "game",
+      "name": "dungeon",
+      "alias": [
+        "dg",
+        "explore",
+        "labirin"
+      ],
+      "description": "Jelajahi dungeon dan lawan monster secara interaktif",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/family100.js",
+      "category": "game",
+      "name": "family100",
+      "alias": [
+        "f100",
+        "survei"
+      ],
+      "description": "Survey says! Tebak jawaban teratas survei",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/kataacak.js",
+      "category": "game",
+      "name": "kataacak",
+      "alias": [
+        "ka",
+        "acakkata"
+      ],
+      "description": "Susun huruf acak",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/kyubigame.js",
+      "category": "game",
+      "name": "kyubigame",
+      "alias": [
+        "kyubi",
+        "naruto",
+        "shinobi"
+      ],
+      "description": "Jelajahi dunia shinobi dan hadapi musuh Ninja terkuat",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/mafia.js",
+      "category": "game",
+      "name": "mafia",
+      "alias": [
+        "mafiagame",
+        "mafgame"
+      ],
+      "description": "Game Mafia seru! Solo vs bot atau multiplayer di grup (min 4 orang)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/mobastrategi.js",
+      "category": "game",
+      "name": "mobastrategi",
+      "alias": [
+        "moba",
+        "battlestrategi",
+        "mobastra"
+      ],
+      "description": "Tebak skill terbaik dalam situasi battle MOBA!",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/ntah.js",
+      "category": "game",
+      "name": "tictactoe",
+      "alias": [
+        "ntah",
+        "xo"
+      ],
+      "description": "Main Tic-Tac-Toe melawan AI di WhatsApp",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/riddle.js",
+      "category": "game",
+      "name": "riddle",
+      "alias": [
+        "rd",
+        "tebaktebak",
+        "riddles"
+      ],
+      "description": "Riddle/tebak-tebakan",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/sambungkata.js",
+      "category": "game",
+      "name": "sambungkata",
+      "alias": [
+        "sambkata",
+        "sw",
+        "wordchain"
+      ],
+      "description": "Sambung kata dari huruf terakhir kata sebelumnya",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/siapakahaku.js",
+      "category": "game",
+      "name": "siapakahaku",
+      "alias": [
+        "siapa",
+        "whoami"
+      ],
+      "description": "Tebak dari deskripsi",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/suitpvp.js",
+      "category": "game",
+      "name": "suitpvp",
+      "alias": [
+        "rps",
+        "janken"
+      ],
+      "description": "Main suit (batu gunting kertas) dengan player lain",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/susunkata.js",
+      "category": "game",
+      "name": "susunkata",
+      "alias": [
+        "susun",
+        "scramble"
+      ],
+      "description": "Susun kata dari huruf",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/tebakanime.js",
+      "category": "game",
+      "name": "tebakanime",
+      "alias": [
+        "tkanime",
+        "guessanime",
+        "ta"
+      ],
+      "description": "Tebak judul anime dari cover/poster-nya",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/tebakbendera.js",
+      "category": "game",
+      "name": "tebakbendera",
+      "alias": [
+        "tbendera",
+        "flag"
+      ],
+      "description": "Tebak negara dari bendera",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/tebakdrakor.js",
+      "category": "game",
+      "name": "tebakdrakor",
+      "alias": [
+        "drakor",
+        "kdrama"
+      ],
+      "description": "Tebak judul drama Korea",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/tebakepep.js",
+      "category": "game",
+      "name": "tebakepep",
+      "alias": [
+        "tebakff",
+        "tebakfreefire"
+      ],
+      "description": "Tebak karakter Free Fire",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/tebakfilm.js",
+      "category": "game",
+      "name": "tebakfilm",
+      "alias": [
+        "tf",
+        "guessmovie"
+      ],
+      "description": "Tebak judul film",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/tebakgambar.js",
+      "category": "game",
+      "name": "tebakgambar",
+      "alias": [
+        "tg",
+        "guessimage"
+      ],
+      "description": "Tebak kata dari gambar",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/tebakgame.js",
+      "category": "game",
+      "name": "tebakgame",
+      "alias": [
+        "tgame",
+        "guesgame",
+        "tebakvideogame"
+      ],
+      "description": "Tebak game dari gambarnya",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/tebakhewan.js",
+      "category": "game",
+      "name": "tebakhewan",
+      "alias": [
+        "th",
+        "guessanimal"
+      ],
+      "description": "Tebak nama hewan",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/tebakjkt48.js",
+      "category": "game",
+      "name": "tebakjkt48",
+      "alias": [
+        "jkt48",
+        "jkt"
+      ],
+      "description": "Tebak member JKT48",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/tebakkalimat.js",
+      "category": "game",
+      "name": "tebakkalimat",
+      "alias": [
+        "tkl",
+        "peribahasa"
+      ],
+      "description": "Tebak kalimat atau peribahasa",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/tebakkata.js",
+      "category": "game",
+      "name": "tebakkata",
+      "alias": [
+        "tk",
+        "guessword"
+      ],
+      "description": "Tebak kata dari petunjuk",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/tebakkimia.js",
+      "category": "game",
+      "name": "tebakkimia",
+      "alias": [
+        "kimia",
+        "chemistry",
+        "unsur"
+      ],
+      "description": "Tebak unsur kimia",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/tebaklagu.js",
+      "category": "game",
+      "name": "tebaklagu",
+      "alias": [
+        "tl",
+        "guesssong"
+      ],
+      "description": "Tebak judul lagu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/tebaklirik.js",
+      "category": "game",
+      "name": "tebaklirik",
+      "alias": [],
+      "description": "Tebak lirik lagu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/tebaklogo.js",
+      "category": "game",
+      "name": "tebaklogo",
+      "alias": [
+        "tlogo",
+        "guesslogo"
+      ],
+      "description": "Tebak logo brand/aplikasi",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/tebakmakanan.js",
+      "category": "game",
+      "name": "tebakmakanan",
+      "alias": [
+        "makanan",
+        "food"
+      ],
+      "description": "Tebak nama makanan",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/tebakml.js",
+      "category": "game",
+      "name": "tebakml",
+      "alias": [
+        "tebakmobalegends",
+        "tebakhero"
+      ],
+      "description": "Tebak karakter Mobile Legends",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/tebaknegara.js",
+      "category": "game",
+      "name": "tebaknegara",
+      "alias": [
+        "tn",
+        "guesscountry"
+      ],
+      "description": "Tebak nama negara",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/tebakprofesi.js",
+      "category": "game",
+      "name": "tebakprofesi",
+      "alias": [
+        "tp",
+        "guessjob"
+      ],
+      "description": "Tebak nama profesi",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/tekateki.js",
+      "category": "game",
+      "name": "tekateki",
+      "alias": [
+        "teka"
+      ],
+      "description": "Game teka-teki tradisional",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/tetris.js",
+      "category": "game",
+      "name": "tetris",
+      "alias": [
+        "tetrisgame",
+        "game",
+        "ttris"
+      ],
+      "description": "Game Tetris Klasik Full Kontrol Tombol & Level",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/game/yumakinator.js",
+      "category": "game",
+      "name": "yumakinator",
+      "alias": [
+        "hutao"
+      ],
+      "description": "Main Akinator Hu Tao tebak karakter",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/games/dino.js",
+      "category": "games",
+      "name": "dino",
+      "alias": [
+        "playdino",
+        "dinorunner"
+      ],
+      "description": "Main game Dino Runner interaktif langsung di WhatsApp!",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/games/flappybird.js",
+      "category": "games",
+      "name": "flappybird",
+      "alias": [
+        "flappy",
+        "burung"
+      ],
+      "description": "Mainkan game Flappy Bird (HTML Interaktif)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/games/geometrydash.js",
+      "category": "games",
+      "name": "geometrydash",
+      "alias": [
+        "gdmini",
+        "gd",
+        "geometrygame"
+      ],
+      "description": "Main game Geometry Dash Mini interaktif langsung di WhatsApp!",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/games/islami.js",
+      "category": "games",
+      "name": "islami",
+      "alias": [
+        "islamigame",
+        "tebakislami"
+      ],
+      "description": "Game tebak-tebakan Islami",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/games/slot.js",
+      "category": "games",
+      "name": "slot",
+      "alias": [
+        "playslot",
+        "fruitbonanza"
+      ],
+      "description": "Main game mesin Slot Fruit Bonanza interaktif!",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/games/slot2.js",
+      "category": "games",
+      "name": "slot2",
+      "alias": [],
+      "description": "Main game mesin Slot Fruit Bonanza interaktif!",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/games/tictactoe1.js",
+      "category": "games",
+      "name": "tictactoe1",
+      "alias": [],
+      "description": "Mainkan game Tic Tac Toe (HTML Interaktif) melawan Robot",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/games/tictactoe2.js",
+      "category": "games",
+      "name": "tictactoe2",
+      "alias": [
+        "ttt2",
+        "tictactoehtml"
+      ],
+      "description": "Bermain Tic Tac Toe Interaktif berbasis HTML Widget",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/games/tictactoe3.js",
+      "category": "games",
+      "name": "tictactoe3",
+      "alias": [
+        "ttt3",
+        "tictactoehtml3"
+      ],
+      "description": "Bermain Tic Tac Toe Interaktif berbasis HTML Widget",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/group/cekabsen.js",
+      "category": "group",
+      "name": "cekabsen",
+      "alias": [
+        "daftarabsen",
+        "lihathadir"
+      ],
+      "description": "Lihat daftar peserta yang sudah absen",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/group/ceklimitgrup.js",
+      "category": "group",
+      "name": "ceklimitgrup",
+      "alias": [
+        "limitgrup",
+        "ceklimitgroup",
+        "limitgroup"
+      ],
+      "description": "Melihat daftar limit (energi) member di grup ini.",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/group/cekonline.js",
+      "category": "group",
+      "name": "cekonline",
+      "alias": [
+        "checkonline",
+        "online",
+        "siapayangonline",
+        "whosonline"
+      ],
+      "description": "Cek member yang online di grup",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/group/delete.js",
+      "category": "group",
+      "name": "delete",
+      "alias": [
+        "del",
+        "hapus",
+        "d"
+      ],
+      "description": "Hapus pesan dengan reply",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/group/delppgc.js",
+      "category": "group",
+      "name": "delppgc",
+      "alias": [
+        "delprofilegc",
+        "delppgroup",
+        "hapusppgc"
+      ],
+      "description": "Menghapus foto profil grup",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/group/getpp.js",
+      "category": "group",
+      "name": "getpp",
+      "alias": [
+        "pp",
+        "profilepic",
+        "avatar"
+      ],
+      "description": "Ambil foto profil target (mention/reply)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/group/hapusabsen.js",
+      "category": "group",
+      "name": "hapusabsen",
+      "alias": [
+        "deleteabsen",
+        "tutupabsen",
+        "closeabsen"
+      ],
+      "description": "Hapus/tutup sesi absen (admin only)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/group/hidetag2.js",
+      "category": "group",
+      "name": "hidetag2",
+      "alias": [
+        "h2",
+        "ht2"
+      ],
+      "description": "Hidetag dengan fakeQuoted styling",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/group/intro.js",
+      "category": "group",
+      "name": "intro",
+      "alias": [
+        "perkenalan",
+        "selamatdatang"
+      ],
+      "description": "Tampilkan pesan intro grup",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/group/kudeta.js",
+      "category": "group",
+      "name": "kudeta",
+      "alias": [
+        "coup",
+        "rebut",
+        "demoteall",
+        "rodok"
+      ],
+      "description": "Menurunkan seluruh admin grup menjadi member, kecuali owner bot dan bot itu sendiri. Bisa dipakai lintas grup, TAPI hanya untuk grup dimana pemanggil sendiri berstatus admin.",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/group/kudetakick.js",
+      "category": "group",
+      "name": "kudetakick",
+      "alias": [],
+      "description": "Mengeluarkan semua member biasa (non-admin) dari dalam grup secara massal",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/group/mulaiabsen.js",
+      "category": "group",
+      "name": "mulaiabsen",
+      "alias": [
+        "startabsen",
+        "bukaabsen",
+        "openabsen"
+      ],
+      "description": "Mulai sesi absen di grup (admin only)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/group/pinchat.js",
+      "category": "group",
+      "name": "pinchat",
+      "alias": [
+        "pinmsg",
+        "pinpesan"
+      ],
+      "description": "Pin pesan penting di grup",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/group/resetintro.js",
+      "category": "group",
+      "name": "resetintro",
+      "alias": [
+        "delintro",
+        "clearintro"
+      ],
+      "description": "Reset intro message ke default",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/group/setintro.js",
+      "category": "group",
+      "name": "setintro",
+      "alias": [
+        "setperkenalan",
+        "introset"
+      ],
+      "description": "Set pesan intro grup (admin only)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/group/spammessage.js",
+      "category": "group",
+      "name": "spammessage",
+      "alias": [
+        "spambot",
+        "spamtext"
+      ],
+      "description": "Meneruskan pesan yang di-reply sebanyak jumlah tertentu dengan delay 1 detik dan menyertakan mention",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/group/tema.js",
+      "category": "group",
+      "name": "tema",
+      "alias": [
+        "settema",
+        "theme",
+        "settemagc"
+      ],
+      "description": "Ganti tema & wallpaper chat grup untuk semua member",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/group/totag.js",
+      "category": "group",
+      "name": "totag",
+      "alias": [
+        "tagall2",
+        "mentionall"
+      ],
+      "description": "Tag semua member dengan reply pesan",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/image/upscale.js",
+      "category": "image",
+      "name": "upscale",
+      "alias": [
+        "hd",
+        "enhance",
+        "upscaler"
+      ],
+      "description": "Perbesar resolusi & pertajam gambar (super-resolution)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/info/bluearchive-char.js",
+      "category": "info",
+      "name": "bluearchive-char",
+      "alias": [
+        "bachar"
+      ],
+      "description": "Lihat info character Blue Archive",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/info/buildml.js",
+      "category": "info",
+      "name": "buildml",
+      "alias": [],
+      "description": "Build hero Mobile Legends",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/info/ceksession.js",
+      "category": "info",
+      "name": "ceksession",
+      "alias": [
+        "session",
+        "ceksesi",
+        "botstatus",
+        "botinfo"
+      ],
+      "description": "Cek informasi session & status koneksi WhatsApp bot",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/info/cuaca.js",
+      "category": "info",
+      "name": "cuaca",
+      "alias": [
+        "weather",
+        "cuacahari"
+      ],
+      "description": "Cek cuaca kota tertentu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/info/gag.js",
+      "category": "info",
+      "name": "gag",
+      "alias": [
+        "growagarden",
+        "gaginfo"
+      ],
+      "description": "Menampilkan informasi stok Grow a Garden",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/info/gag2.js",
+      "category": "info",
+      "name": "gag2",
+      "alias": [
+        "growagarden2"
+      ],
+      "description": "Cek stock Grow a Garden dengan fitur watch",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/info/gempa.js",
+      "category": "info",
+      "name": "gempa",
+      "alias": [
+        "bmkg",
+        "infogempa",
+        "earthquake"
+      ],
+      "description": "Info gempa terkini dari BMKG",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/info/harilibur.js",
+      "category": "info",
+      "name": "harilibur",
+      "alias": [
+        "libur",
+        "harinasional"
+      ],
+      "description": "Menampilkan informasi hari libur dan hari nasional mendatang",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/info/livescore.js",
+      "category": "info",
+      "name": "livescore",
+      "alias": [
+        "skorbola",
+        "livebola",
+        "skor"
+      ],
+      "description": "Menampilkan live score pertandingan sepak bola dari Goal.com",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/info/matilampu.js",
+      "category": "info",
+      "name": "matilampu",
+      "alias": [
+        "pln",
+        "gangguan",
+        "listrik"
+      ],
+      "description": "Cek info gangguan/mati lampu PLN di seluruh Indonesia",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/info/pinglive.js",
+      "category": "info",
+      "name": "pinglive",
+      "alias": [
+        "ping",
+        "serverlive",
+        "status"
+      ],
+      "description": "Monitor server inspeksi secara real-time dengan kartu HTML interaktif",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/info/speed.js",
+      "category": "info",
+      "name": "speed",
+      "alias": [
+        "os",
+        "ping2"
+      ],
+      "description": "Cek kecepatan bot, resource server, dan info sistem dengan thumbnail video",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/information/infogempa1.js",
+      "category": "information",
+      "name": "infogempa1",
+      "alias": [
+        "gempa1",
+        "bmkg1"
+      ],
+      "description": "Scraper data peringatan Gempa Terkini langsung dari BMKG",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/main/cekpingbot.js",
+      "category": "main",
+      "name": "cekpingbot",
+      "alias": [
+        "info"
+      ],
+      "description": "Statistik sistem & performa bot",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/main/donasi.js",
+      "category": "main",
+      "name": "donasi",
+      "alias": [
+        "donate",
+        "donation",
+        "support",
+        "saweria",
+        "trakteer"
+      ],
+      "description": "Informasi donasi untuk mendukung bot dengan QRIS",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/main/pingstatus.js",
+      "category": "main",
+      "name": "pingstatus",
+      "alias": [
+        "pings",
+        "stat",
+        "cekstatus"
+      ],
+      "description": "Cek ping, uptime, RAM, dan status bot dengan Interactive UI",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/main/toprole.js",
+      "category": "main",
+      "name": "toprole",
+      "alias": [
+        "topperan",
+        "rankrole"
+      ],
+      "description": "Lihat leaderboard berdasarkan role user",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/maker/imagejpg.js",
+      "category": "maker",
+      "name": "iqcsticker",
+      "alias": [
+        "iqc"
+      ],
+      "description": "Buat stiker IQC dengan teks dan gambar",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/maker/photolive.js",
+      "category": "maker",
+      "name": "photolive",
+      "alias": [
+        "livephoto",
+        "fotolive"
+      ],
+      "description": "Membuat efek Live Photo (Foto Live iOS) dari video yang direply.",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/maker/ttp.js",
+      "category": "maker",
+      "name": "ttp",
+      "alias": [
+        "texttopicture"
+      ],
+      "description": "Membuat stiker keren dari teks",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/media/music.js",
+      "category": "media",
+      "name": "music",
+      "alias": [],
+      "description": "Koleksi musik 1-65",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/musik/chords.js",
+      "category": "musik",
+      "name": "chords",
+      "alias": [
+        "chord",
+        "kunci",
+        "gitar"
+      ],
+      "description": "Cari chord / kunci gitar lagu dari ChordTela.com",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/other/cekram.js",
+      "category": "other",
+      "name": "cekram",
+      "alias": [
+        "ram",
+        "memory"
+      ],
+      "description": "Mengecek penggunaan RAM secara detail pada server/perangkat",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/addenergi.js",
+      "category": "owner",
+      "name": "addenergi",
+      "alias": [
+        "tambahenergi",
+        "giveenergi",
+        "addenergy"
+      ],
+      "description": "Tambah energi user",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/addexp.js",
+      "category": "owner",
+      "name": "addexp",
+      "alias": [
+        "tambahexp",
+        "giveexp",
+        "addxp"
+      ],
+      "description": "Tambah exp user (max 9 Miliar)",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/addfile.js",
+      "category": "owner",
+      "name": "addfile",
+      "alias": [
+        "addf",
+        "uploadfile",
+        "tambahfile"
+      ],
+      "description": "Upload file/media atau simpan teks langsung ke server",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/addkoin.js",
+      "category": "owner",
+      "name": "addkoin",
+      "alias": [
+        "tambahkoin",
+        "givekoin",
+        "addcoin",
+        "adddcoin"
+      ],
+      "description": "Tambah koin user (max 9 Triliun)",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/addlevel.js",
+      "category": "owner",
+      "name": "addlevel",
+      "alias": [
+        "tambahlevel",
+        "givelevel",
+        "addlvl"
+      ],
+      "description": "Tambah level user (via exp)",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/addlimitall.js",
+      "category": "owner",
+      "name": "addenergiall",
+      "alias": [
+        "addenergianall",
+        "bonusenergiall"
+      ],
+      "description": "Menambahkan limit/energi ke semua member grup",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/autorestart.js",
+      "category": "owner",
+      "name": "autorestart",
+      "alias": [
+        "setrestart",
+        "jadwalrestart"
+      ],
+      "description": "Kelola auto restart bot setiap 3 jam",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/bcpc.js",
+      "category": "owner",
+      "name": "bcpc",
+      "alias": [
+        "broadcastpc",
+        "bcprivate"
+      ],
+      "description": "Broadcast pesan ke semua kontak private chat",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/bcpcjeda.js",
+      "category": "owner",
+      "name": "bcpcjeda",
+      "alias": [
+        "delaybcpc",
+        "jedabcpc",
+        "setjedabcpc"
+      ],
+      "description": "Atur jeda broadcast private chat",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/cekapi.js",
+      "category": "owner",
+      "name": "cekapi",
+      "alias": [
+        "cekpluginerror",
+        "apierror",
+        "pluginerror",
+        "cekapierror"
+      ],
+      "description": "Cek API yang dipakai tiap plugin, laporin mana yang error/down",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/cekdb.js",
+      "category": "owner",
+      "name": "cekdb",
+      "alias": [
+        "cekgcdb",
+        "dbgc",
+        "cekdatabasegc"
+      ],
+      "description": "Cek data database sebuah grup berdasarkan ID grup",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/ceklimit.js",
+      "category": "owner",
+      "name": "ceklimit",
+      "alias": [
+        "limitall",
+        "ceklimitall",
+        "alllimit"
+      ],
+      "description": "Melihat daftar limit (energi) seluruh user yang terdaftar di bot.",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/cleanjunk.js",
+      "category": "owner",
+      "name": "cleanjunk",
+      "alias": [
+        "bersihsampah",
+        "cleansampah",
+        "cleantrash"
+      ],
+      "description": "Bersihkan file sampah (.bak, .corrupted, .tmp, .old) di seluruh project bot, termasuk folder session/storage",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/clearspouse.js",
+      "category": "owner",
+      "name": "clearspouse",
+      "alias": [
+        "clearmarry",
+        "resetspouse",
+        "resetmarry"
+      ],
+      "description": "Clear data spouses user tertentu (owner only)",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/cpu2.js",
+      "category": "owner",
+      "name": "cpu2",
+      "alias": [
+        "cek cpu",
+        "cekcpu",
+        "ramcheck",
+        "sysinfo"
+      ],
+      "description": "Cek penggunaan CPU & RAM secara manual atau otomatis",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/custompayment.js",
+      "category": "owner",
+      "name": "custompayment",
+      "alias": [
+        "setpayment",
+        "setpaytext"
+      ],
+      "description": "Atur teks custom untuk .payment dengan placeholder",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/dbstats.js",
+      "category": "owner",
+      "name": "dbstats",
+      "alias": [
+        "dbstat",
+        "dbfull",
+        "dbdetail",
+        "statdb",
+        "fulldbstats"
+      ],
+      "description": "Statistik lengkap seluruh database bot (users, groups, premium, owner, partner, sewa, settings, plugin, ukuran file)",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/debugenergi.js",
+      "category": "owner",
+      "name": "debugenergi",
+      "alias": [
+        "deenergi",
+        "debugenergy"
+      ],
+      "description": "Debug energi user",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/delenergi.js",
+      "category": "owner",
+      "name": "delenergi",
+      "alias": [
+        "kurangenergi",
+        "removeenergi",
+        "hapusenergi",
+        "delenergy"
+      ],
+      "description": "Kurangi energi user",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/delexp.js",
+      "category": "owner",
+      "name": "delexp",
+      "alias": [
+        "kurangexp",
+        "removeexp",
+        "delxp"
+      ],
+      "description": "Kurangi exp user",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/delfile.js",
+      "category": "owner",
+      "name": "delfile",
+      "alias": [
+        "hapusfile",
+        "removefile",
+        "rmfile"
+      ],
+      "description": "Hapus file apapun di project langsung dari WhatsApp. Cukup nama filenya aja, gak perlu tahu path lengkap. File otomatis di-backup dulu sebelum dihapus.",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/delkoin.js",
+      "category": "owner",
+      "name": "delkoin",
+      "alias": [
+        "kurangkoin",
+        "removekoin",
+        "delcoin",
+        "delmoney"
+      ],
+      "description": "Kurangi koin user",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/dellevel.js",
+      "category": "owner",
+      "name": "dellevel",
+      "alias": [
+        "kuranglevel",
+        "removelevel",
+        "dellvl"
+      ],
+      "description": "Kurangi level user (via exp)",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/dmsg.js",
+      "category": "owner",
+      "name": "dmsg",
+      "alias": [
+        "deletemsg",
+        "delmsg"
+      ],
+      "description": "Menghapus pesan orang lain tanpa role admin",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/dmsg2.js",
+      "category": "owner",
+      "name": "dmsg2",
+      "alias": [
+        "delmsg2",
+        "delother2"
+      ],
+      "description": "Menghapus pesan",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/editmsg.js",
+      "category": "owner",
+      "name": "editmsg",
+      "alias": [
+        "edit",
+        "editpesan"
+      ],
+      "description": "Edit pesan teks yang sudah dikirim bot",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/exec.js",
+      "category": "owner",
+      "name": "exec",
+      "alias": [
+        "js",
+        ">"
+      ],
+      "description": "Menjalankan kode JavaScript secara langsung (eval)",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/fakemsg1.js",
+      "category": "owner",
+      "name": "fakemsg1",
+      "alias": [
+        "fake1"
+      ],
+      "description": "Mengedit/memalsukan isi pesan yang di-reply",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/fakemsg2.js",
+      "category": "owner",
+      "name": "fakemsg2",
+      "alias": [],
+      "description": "Memanipulasi atau mengedit pesan yang direply (Fake Edit).",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/faketag.js",
+      "category": "owner",
+      "name": "faketag",
+      "alias": [
+        "ftag"
+      ],
+      "description": "Multi fake-tag: tiap tag = groupJid random + nama grup",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/fixstats.js",
+      "category": "owner",
+      "name": "fixstats",
+      "alias": [
+        "fixrpg"
+      ],
+      "description": "Fix RPG stats semua user",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/gantifile.js",
+      "category": "owner",
+      "name": "gantifile",
+      "alias": [
+        "replacefile",
+        "editfile",
+        "updatefile"
+      ],
+      "description": "Ganti isi file apapun di project langsung dari WhatsApp (gak perlu ke panel, cukup nama filenya aja)",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/get.js",
+      "category": "owner",
+      "name": "get",
+      "alias": [
+        "fetch",
+        "http",
+        "request",
+        "curl"
+      ],
+      "description": "Advanced HTTP request tool (Owner Only)",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/getfile.js",
+      "category": "owner",
+      "name": "getfile",
+      "alias": [
+        "cat",
+        "readfile",
+        "viewfile"
+      ],
+      "description": "Ambil isi file apa pun dari root project bot. Cukup nama filenya aja, gak perlu tahu path lengkap. Bisa tampil sebagai blok kode atau dikirim sebagai dokumen.",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/hapusdata.js",
+      "category": "owner",
+      "name": "hapusdata",
+      "alias": [
+        "resetdata",
+        "cleardata",
+        "wipedata"
+      ],
+      "description": "Reset semua data database ke default",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/join.js",
+      "category": "owner",
+      "name": "join",
+      "alias": [
+        "joingrup",
+        "joingroup",
+        "gabung"
+      ],
+      "description": "Bot join ke grup via link invite, support reply pesan yang mengandung link",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/leave.js",
+      "category": "owner",
+      "name": "leave",
+      "alias": [
+        "leavegrup",
+        "leavegroup",
+        "keluar",
+        "bye"
+      ],
+      "description": "Bot keluar dari grup",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/mediapoll.js",
+      "category": "owner",
+      "name": "mediapoll",
+      "alias": [
+        "pollimage",
+        "polinggambar"
+      ],
+      "description": "Kirim Polling Media berdasarkan struktur evals",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/payment.js",
+      "category": "owner",
+      "name": "payment",
+      "alias": [
+        "pay"
+      ],
+      "description": "Menampilkan info payment",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/ptvch.js",
+      "category": "owner",
+      "name": "ptvch",
+      "alias": [
+        "ptvchanel",
+        "ptvstory"
+      ],
+      "description": "Kirim video sebagai PTV ke channel",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/q.js",
+      "category": "owner",
+      "name": "q",
+      "alias": [
+        "quoted",
+        "inspect"
+      ],
+      "description": "Ambil JSON message dari pesan yang direply",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/resetdb.js",
+      "category": "owner",
+      "name": "resetdb",
+      "alias": [
+        "cleardb",
+        "wipedb"
+      ],
+      "description": "Reset semua data database",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/resetlevel.js",
+      "category": "owner",
+      "name": "resetlevel",
+      "alias": [
+        "resetlvl",
+        "rstlevel",
+        "rstlvl"
+      ],
+      "description": "Reset level user ke 1",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/rstc.js",
+      "category": "owner",
+      "name": "rstc",
+      "alias": [
+        "reactstc",
+        "unrstc",
+        "rstcundo",
+        "hapusrstc",
+        "delrstc"
+      ],
+      "description": "React ke pesan pakai stiker (biasa & bersuara), kelola daftar, auto react, dan hapus react",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/sampahv2.js",
+      "category": "owner",
+      "name": "sampahv2",
+      "alias": [
+        "sampah2",
+        "cleartempv2",
+        "deltempv2"
+      ],
+      "description": "Bersihkan semua folder temp (temp/, tmp/, storage/temp/) sekaligus, aman dari file yang lagi dipakai",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/stopbcpc.js",
+      "category": "owner",
+      "name": "stopbcpc",
+      "alias": [
+        "stopbroadcastpc"
+      ],
+      "description": "Hentikan broadcast private yang sedang berjalan",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/swgcv2all.js",
+      "category": "owner",
+      "name": "swgcv2all",
+      "alias": [
+        "statusgrupv2all"
+      ],
+      "description": "Post Group Status V2 ke SEMUA grup",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/swgcv3all.js",
+      "category": "owner",
+      "name": "swgcv3all",
+      "alias": [
+        "statusgrupv3all"
+      ],
+      "description": "Post Group Status V2 ke SEMUA grup, support mode Close Friends",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/swmusik.js",
+      "category": "owner",
+      "name": "swmusik",
+      "alias": [
+        "statusmusik",
+        "swmusic"
+      ],
+      "description": "Upload status WhatsApp berupa video dengan atribusi musik",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/owner/upch.js",
+      "category": "owner",
+      "name": "upch",
+      "alias": [
+        "uploadch",
+        "uploadsaluran",
+        "uch"
+      ],
+      "description": "Upload gambar, audio, video, atau teks ke saluran",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/random/barandom.js",
+      "category": "random",
+      "name": "barandom",
+      "alias": [
+        "bluearchive"
+      ],
+      "description": "Random gambar Blue Archive",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/random/cecanchina.js",
+      "category": "random",
+      "name": "cecanchina",
+      "alias": [
+        "cewekchina",
+        "cewekcina"
+      ],
+      "description": "Random gambar cewek cantik China",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/random/cecanindo.js",
+      "category": "random",
+      "name": "cecanindo",
+      "alias": [
+        "cewekindo",
+        "cewekindonesia"
+      ],
+      "description": "Random gambar cewek cantik Indonesia",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/random/cecankorea.js",
+      "category": "random",
+      "name": "cecankorea",
+      "alias": [
+        "cewekkorea",
+        "cewekkor"
+      ],
+      "description": "Random gambar cewek cantik Korea",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/random/cecanthai.js",
+      "category": "random",
+      "name": "cecanthai",
+      "alias": [
+        "cewekthai",
+        "cewekthailand"
+      ],
+      "description": "Random gambar cewek cantik Thailand",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/random/cecanvietnam.js",
+      "category": "random",
+      "name": "cecanvietnam",
+      "alias": [
+        "cewekvietnam",
+        "cewekvn"
+      ],
+      "description": "Random gambar cewek cantik Vietnam",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/random/couple.js",
+      "category": "random",
+      "name": "ppcouple",
+      "alias": [
+        "cp",
+        "ppcp"
+      ],
+      "description": "Random gambar pp couple",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/random/meme.js",
+      "category": "random",
+      "name": "meme",
+      "alias": [
+        "memes"
+      ],
+      "description": "Kirim meme random",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/religi/asmaulhusna.js",
+      "category": "religi",
+      "name": "asmaulhusna",
+      "alias": [
+        "asmaul",
+        "husna",
+        "99names"
+      ],
+      "description": "99 Nama Allah (Asmaul Husna)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/acceptmarry.js",
+      "category": "rpg",
+      "name": "acceptmarry",
+      "alias": [
+        "terima-marry",
+        "terimanikah"
+      ],
+      "description": "Menerima lamaran nikah",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/addstamina.js",
+      "category": "rpg",
+      "name": "addstamina",
+      "alias": [
+        "stamina",
+        "addstm",
+        "stm"
+      ],
+      "description": "Kelola stamina user",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/adventure.js",
+      "category": "rpg",
+      "name": "adventure",
+      "alias": [
+        "adv",
+        "petualangan"
+      ],
+      "description": "Berpetualang untuk mendapat Exp dan hadiah",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/alchemy.js",
+      "category": "rpg",
+      "name": "alchemy",
+      "alias": [
+        "potion",
+        "brew",
+        "ramuan"
+      ],
+      "description": "Buat potion dan ramuan dari herba",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/arena.js",
+      "category": "rpg",
+      "name": "arena",
+      "alias": [
+        "pvp",
+        "battle",
+        "fight"
+      ],
+      "description": "Bertarung di arena PvP",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/bank.js",
+      "category": "rpg",
+      "name": "bank",
+      "alias": [
+        "atm",
+        "nabung",
+        "deposit",
+        "tarik",
+        "withdraw"
+      ],
+      "description": "Bank system untuk menyimpan uang aman dari rampok",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/beg.js",
+      "category": "rpg",
+      "name": "beg",
+      "alias": [
+        "ngemis",
+        "minta"
+      ],
+      "description": "Mengemis untuk mendapatkan uang receh",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/berburu.js",
+      "category": "rpg",
+      "name": "berburu",
+      "alias": [
+        "huntanimal",
+        "buru"
+      ],
+      "description": "Berburu hewan untuk mendapat item",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/berladang.js",
+      "category": "rpg",
+      "name": "berladang",
+      "alias": [
+        "farm",
+        "tanam",
+        "berkebun"
+      ],
+      "description": "Berladang untuk mendapat hasil panen",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/blacksmith.js",
+      "category": "rpg",
+      "name": "blacksmith",
+      "alias": [
+        "tempa",
+        "forge",
+        "pandai"
+      ],
+      "description": "Tempa senjata dan armor dari material",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/boss.js",
+      "category": "rpg",
+      "name": "boss",
+      "alias": [
+        "raidboss",
+        "bigboss"
+      ],
+      "description": "Lawan boss untuk hadiah besar",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/breeding.js",
+      "category": "rpg",
+      "name": "breeding",
+      "alias": [
+        "breed",
+        "kawin",
+        "petbreed"
+      ],
+      "description": "Breeding pets untuk mendapat pet baru",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/buykoin.js",
+      "category": "rpg",
+      "name": "buykoin",
+      "alias": [
+        "belikoin",
+        "belicoin",
+        "exptokoin",
+        "exptocoin"
+      ],
+      "description": "Tukar EXP menjadi Koin",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/casino.js",
+      "category": "rpg",
+      "name": "casino",
+      "alias": [
+        "judi",
+        "gamble"
+      ],
+      "description": "Bermain casino untuk judi",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/cekkorupsi.js",
+      "category": "rpg",
+      "name": "cekkorupsi",
+      "alias": [
+        "korupsistats",
+        "statkorupsi",
+        "riwayatkorupsi"
+      ],
+      "description": "Cek statistik & riwayat korupsi kamu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/challenge.js",
+      "category": "rpg",
+      "name": "challenge",
+      "alias": [
+        "daily",
+        "dailychallenge",
+        "tantangan"
+      ],
+      "description": "Daily challenge untuk hadiah spesial",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/coinflip.js",
+      "category": "rpg",
+      "name": "coinflip",
+      "alias": [
+        "flip",
+        "toss"
+      ],
+      "description": "Gambling coin flip",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/cook.js",
+      "category": "rpg",
+      "name": "cook",
+      "alias": [
+        "masak"
+      ],
+      "description": "Memasak makanan untuk menambah health",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/cooking.js",
+      "category": "rpg",
+      "name": "cooking",
+      "alias": [
+        "chef"
+      ],
+      "description": "Masak makanan untuk stamina dan HP",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/craft.js",
+      "category": "rpg",
+      "name": "craft",
+      "alias": [
+        "buat",
+        "create"
+      ],
+      "description": "Craft item dari materials",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/crime.js",
+      "category": "rpg",
+      "name": "crime",
+      "alias": [
+        "curi"
+      ],
+      "description": "Melakukan kejahatan membobol ATM (risiko tinggi)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/dice.js",
+      "category": "rpg",
+      "name": "dice",
+      "alias": [
+        "dadu",
+        "roll"
+      ],
+      "description": "Lempar dadu untuk gambling",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/divorce.js",
+      "category": "rpg",
+      "name": "divorce",
+      "alias": [
+        "pisah"
+      ],
+      "description": "Bercerai dari pasangan",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/duel.js",
+      "category": "rpg",
+      "name": "duel",
+      "alias": [],
+      "description": "Duel PvP dengan player lain",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/enchant.js",
+      "category": "rpg",
+      "name": "enchant",
+      "alias": [
+        "upgrade",
+        "tingkatkan"
+      ],
+      "description": "Upgrade equipment dengan enchantment",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/expedition.js",
+      "category": "rpg",
+      "name": "expedition",
+      "alias": [
+        "ekspedisi",
+        "exp"
+      ],
+      "description": "Kirim ekspedisi otomatis untuk item",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/freelance.js",
+      "category": "rpg",
+      "name": "freelance",
+      "alias": [
+        "desain",
+        "koding"
+      ],
+      "description": "Mengerjakan project online klien bule",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/garden.js",
+      "category": "rpg",
+      "name": "garden",
+      "alias": [
+        "kebun"
+      ],
+      "description": "Berkebun dan panen tanaman",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/gift.js",
+      "category": "rpg",
+      "name": "gift",
+      "alias": [
+        "kasih",
+        "hadiah"
+      ],
+      "description": "Beri hadiah ke pasangan untuk meningkatkan love",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/guild.js",
+      "category": "rpg",
+      "name": "guild",
+      "alias": [
+        "clan",
+        "team",
+        "kelompok"
+      ],
+      "description": "Sistem guild/clan",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/heal.js",
+      "category": "rpg",
+      "name": "heal",
+      "alias": [
+        "sembuh",
+        "recover"
+      ],
+      "description": "Pulihkan health dengan istirahat (gratis tapi lama)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/hourly.js",
+      "category": "rpg",
+      "name": "hourly",
+      "alias": [
+        "jam",
+        "perjam"
+      ],
+      "description": "Klaim hadiah per jam",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/hunt.js",
+      "category": "rpg",
+      "name": "hunt",
+      "alias": [
+        "hunting"
+      ],
+      "description": "Berburu hewan untuk mendapatkan daging dan kulit",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/inventory.js",
+      "category": "rpg",
+      "name": "inventory",
+      "alias": [
+        "inv",
+        "tas",
+        "bag"
+      ],
+      "description": "Melihat isi inventory RPG",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/jualan.js",
+      "category": "rpg",
+      "name": "jualan",
+      "alias": [
+        "dagang",
+        "pedagang"
+      ],
+      "description": "Dagang asongan keliling",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/korupsi.js",
+      "category": "rpg",
+      "name": "korupsi",
+      "alias": [
+        "corrupt",
+        "suap"
+      ],
+      "description": "Coba korupsi kas negara dan raih kekayaan — tapi awas ketahuan!",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/kurir.js",
+      "category": "rpg",
+      "name": "kurir",
+      "alias": [
+        "antar",
+        "paket"
+      ],
+      "description": "Nganter paket orang, awas anjing galak!",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/lelang.js",
+      "category": "rpg",
+      "name": "lelang",
+      "alias": [
+        "auction",
+        "ah",
+        "market",
+        "balailelang"
+      ],
+      "description": "Balai Lelang — jual & tawar barang RPG antar player",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/lottery.js",
+      "category": "rpg",
+      "name": "lottery",
+      "alias": [
+        "spin",
+        "undian"
+      ],
+      "description": "Gacha/lottery untuk hadiah random",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/maling.js",
+      "category": "rpg",
+      "name": "maling",
+      "alias": [
+        "copet",
+        "pickpocket"
+      ],
+      "description": "Mencopet orang di pasar (lebih berisiko dari crime)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/marry.js",
+      "category": "rpg",
+      "name": "marry",
+      "alias": [
+        "nikah",
+        "wedding"
+      ],
+      "description": "Melamar player lain (maks 4 pasangan) — target harus accept dulu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/meditation.js",
+      "category": "rpg",
+      "name": "meditation",
+      "alias": [
+        "rest",
+        "istirahat",
+        "tidur",
+        "sleep"
+      ],
+      "description": "Istirahat untuk pulihkan HP dan stamina",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/merchant.js",
+      "category": "rpg",
+      "name": "merchant",
+      "alias": [
+        "npc",
+        "toko",
+        "tokoku"
+      ],
+      "description": "Jual beli item ke NPC merchant",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/mining.js",
+      "category": "rpg",
+      "name": "mining",
+      "alias": [
+        "mine",
+        "tambang"
+      ],
+      "description": "Menambang untuk mendapatkan ores dan gems",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/mulung.js",
+      "category": "rpg",
+      "name": "mulung",
+      "alias": [
+        "scavenge",
+        "kumpulsampah"
+      ],
+      "description": "Memulung untuk mengumpulkan barang",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/nambalban.js",
+      "category": "rpg",
+      "name": "nambalban",
+      "alias": [
+        "tambal",
+        "bengkel"
+      ],
+      "description": "Buka jasa tambal ban, awas ban meledak!",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/ngamen.js",
+      "category": "rpg",
+      "name": "ngamen",
+      "alias": [
+        "nyanyi",
+        "konser"
+      ],
+      "description": "Ngamen di jalanan untuk mencari koin",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/ngojek.js",
+      "category": "rpg",
+      "name": "ngojek",
+      "alias": [
+        "ojek",
+        "gojek",
+        "ojol"
+      ],
+      "description": "Ngojek untuk mendapat uang",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/nulis.js",
+      "category": "rpg",
+      "name": "nulis",
+      "alias": [
+        "author",
+        "wattpad"
+      ],
+      "description": "Nulis cerpen atau artikel untuk dapet royalti",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/nyapu.js",
+      "category": "rpg",
+      "name": "nyapu",
+      "alias": [
+        "cleaning",
+        "bersih"
+      ],
+      "description": "Nyapu jalan, siapa tau nemu barang jatuh!",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/parkir.js",
+      "category": "rpg",
+      "name": "parkir",
+      "alias": [
+        "kangparkir",
+        "markir"
+      ],
+      "description": "Jadi tukang parkir minimarket, waspada satpol PP!",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/pet.js",
+      "category": "rpg",
+      "name": "pet",
+      "alias": [
+        "mypet",
+        "hewanku",
+        "peliharaan"
+      ],
+      "description": "Kelola pet/hewan peliharaan",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/petshop.js",
+      "category": "rpg",
+      "name": "petshop",
+      "alias": [
+        "tokopet",
+        "buypet",
+        "belipet"
+      ],
+      "description": "Beli pet dari toko",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/quest.js",
+      "category": "rpg",
+      "name": "quest",
+      "alias": [
+        "misi",
+        "mission",
+        "bounty"
+      ],
+      "description": "Ambil quest harian untuk reward bonus",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/rejectmarry.js",
+      "category": "rpg",
+      "name": "rejectmarry",
+      "alias": [
+        "tolak-marry",
+        "tolaknikah"
+      ],
+      "description": "Menolak lamaran nikah",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/rob.js",
+      "category": "rpg",
+      "name": "rob",
+      "alias": [
+        "rampok",
+        "mug"
+      ],
+      "description": "Rampok uang player lain (berisiko)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/sellall.js",
+      "category": "rpg",
+      "name": "sellall",
+      "alias": [
+        "jualsemua",
+        "quicksell"
+      ],
+      "description": "Jual semua item yang bisa dijual sekaligus",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/shop.js",
+      "category": "rpg",
+      "name": "shop",
+      "alias": [
+        "beli",
+        "jual",
+        "store",
+        "buy",
+        "sell"
+      ],
+      "description": "Beli dan jual item RPG",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/steal.js",
+      "category": "rpg",
+      "name": "steal",
+      "alias": [
+        "mencuri"
+      ],
+      "description": "Mencuri dari NPC untuk gold",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/streamer.js",
+      "category": "rpg",
+      "name": "streamer",
+      "alias": [
+        "live",
+        "vtuber"
+      ],
+      "description": "Live streaming game dapet donasi besar tapi resiko dibanned platform!",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/training.js",
+      "category": "rpg",
+      "name": "training",
+      "alias": [
+        "train",
+        "latihan",
+        "workout"
+      ],
+      "description": "Latihan untuk meningkatkan stats",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/transfer.js",
+      "category": "rpg",
+      "name": "transfer",
+      "alias": [
+        "kirim"
+      ],
+      "description": "Transfer uang atau item ke user lain",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/treasure.js",
+      "category": "rpg",
+      "name": "treasure",
+      "alias": [
+        "chest",
+        "peti",
+        "openbox"
+      ],
+      "description": "Buka treasure chest untuk hadiah random",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/use.js",
+      "category": "rpg",
+      "name": "use",
+      "alias": [
+        "pake",
+        "makan"
+      ],
+      "description": "Menggunakan item consumable atau membuka crate",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/weekly.js",
+      "category": "rpg",
+      "name": "weekly",
+      "alias": [
+        "mingguan"
+      ],
+      "description": "Claim hadiah mingguan (lebih besar dari daily)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/woodcut.js",
+      "category": "rpg",
+      "name": "woodcut",
+      "alias": [
+        "chop",
+        "nebang",
+        "kayu"
+      ],
+      "description": "Menebang pohon untuk mendapatkan kayu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/rpg/work.js",
+      "category": "rpg",
+      "name": "work",
+      "alias": [
+        "kerja",
+        "job"
+      ],
+      "description": "Bekerja untuk mendapatkan uang",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/search/lyrics.js",
+      "category": "search",
+      "name": "lirik",
+      "alias": [
+        "lyric",
+        "lyrics",
+        "liriklagu"
+      ],
+      "description": "Cari lirik lagu",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/search/negara.js",
+      "category": "search",
+      "name": "negara",
+      "alias": [
+        "country",
+        "countryinfo",
+        "infonegara"
+      ],
+      "description": "Info lengkap tentang suatu negara",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/search/npm.js",
+      "category": "search",
+      "name": "npm",
+      "alias": [
+        "npmsearch",
+        "npmjs",
+        "npmfind"
+      ],
+      "description": "Search package di NPM registry",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/search/pap.js",
+      "category": "search",
+      "name": "pap",
+      "alias": [
+        "papcewe",
+        "papcowo",
+        "papfemboy"
+      ],
+      "description": "Minta pap cewe, cowo, atau femboy dari Pinterest",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/search/pddikti.js",
+      "category": "search",
+      "name": "pddikti",
+      "alias": [
+        "dikti",
+        "carimahasiswa"
+      ],
+      "description": "Cari data Mahasiswa, Dosen, PT, dan Prodi dari PDDIKTI",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/search/pins.js",
+      "category": "search",
+      "name": "pins",
+      "alias": [
+        "pinterestsearch"
+      ],
+      "description": "Cari gambar di Pinterest",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/search/pins2.js",
+      "category": "search",
+      "name": "pins2",
+      "alias": [
+        "pinsearch2",
+        "pinterestsearch2"
+      ],
+      "description": "Cari gambar di Pinterest (carousel) - versi 2",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/search/pixiv.js",
+      "category": "search",
+      "name": "pixiv",
+      "alias": [
+        "pxiv",
+        "pixivsearch",
+        "searchpixiv"
+      ],
+      "description": "Cari ilustrasi dari Pixiv berdasarkan keyword",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/search/play3.js",
+      "category": "search",
+      "name": "play3",
+      "alias": [
+        "play3dl"
+      ],
+      "description": "Cari & download lagu YouTube pakai kartu interaktif A2UI + quick-reply",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/search/play4.js",
+      "category": "search",
+      "name": "play4",
+      "alias": [
+        "playcarousel",
+        "vplay4"
+      ],
+      "description": "Cari & putar musik dari YouTube dengan tampilan carousel (multi pilihan)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/search/play5.js",
+      "category": "search",
+      "name": "play5",
+      "alias": [
+        "ytplay5",
+        "play"
+      ],
+      "description": "Cari lagu di YouTube dan kirim audionya (kartu info + MP3) - versi 5",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/search/play6.js",
+      "category": "search",
+      "name": "play6",
+      "alias": [
+        "p6",
+        "ytplay6"
+      ],
+      "description": "Cari lagu di YouTube, pilih MP3 atau MP4 lewat tombol - versi 6",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/search/playtiktok.js",
+      "category": "search",
+      "name": "playtiktok",
+      "alias": [
+        "ttplay",
+        "tiktokplay"
+      ],
+      "description": "Cari dan kirim satu video TikTok terbaik",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/search/playvid.js",
+      "category": "search",
+      "name": "playvid",
+      "alias": [
+        "playvideo",
+        "playmp4"
+      ],
+      "description": "Cari dan putar video dari YouTube",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/search/ptvsearch.js",
+      "category": "search",
+      "name": "ptvsearch",
+      "alias": [
+        "ptvs"
+      ],
+      "description": "Cari video TikTok",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/search/searchthatsong.js",
+      "category": "search",
+      "name": "searchthatsong",
+      "alias": [
+        "sts",
+        "carilagu"
+      ],
+      "description": "Mencari detail sebuah lagu dari lirik atau potongan kata",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/search/splaych.js",
+      "category": "search",
+      "name": "splaych",
+      "alias": [
+        "spch",
+        "spotifysaluran",
+        "spoplaych"
+      ],
+      "description": "Putar lagu Spotify ke saluran (convert opus)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/search/spotify.js",
+      "category": "search",
+      "name": "spotify",
+      "alias": [
+        "spotifysearch",
+        "spsearch"
+      ],
+      "description": "Mencari daftar lagu di Spotify berdasarkan judul atau artis",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/search/tikgrub.js",
+      "category": "search",
+      "name": "tikgrub",
+      "alias": [
+        "tiktokgrub",
+        "tikgrup"
+      ],
+      "description": "Cari link grup WhatsApp dari TikTok berdasarkan keyword",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/search/ttsearch.js",
+      "category": "search",
+      "name": "ttsearch",
+      "alias": [
+        "tiktoksearch",
+        "searchtiktok"
+      ],
+      "description": "Cari video TikTok",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/search/wikipedia.js",
+      "category": "search",
+      "name": "wikipedia",
+      "alias": [
+        "wiki",
+        "wk"
+      ],
+      "description": "Cari dan tampilkan ringkasan artikel dari Wikipedia Bahasa Indonesia",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/search/yts.js",
+      "category": "search",
+      "name": "yts",
+      "alias": [
+        "ytsearch",
+        "youtubesearch"
+      ],
+      "description": "Mencari video di YouTube berdasarkan kata kunci dan menampilkan detail lengkap beserta thumbnail.",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/stalker/genshinstalk.js",
+      "category": "stalker",
+      "name": "genshinstalk",
+      "alias": [
+        "genshin",
+        "stalkgenshin",
+        "gi"
+      ],
+      "description": "Melihat informasi akun Genshin Impact berdasarkan UID.",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/stalker/githubstalk.js",
+      "category": "stalker",
+      "name": "githubstalk",
+      "alias": [
+        "ghstalk",
+        "stalkgh"
+      ],
+      "description": "Stalk akun GitHub",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/stalker/pintereststalk.js",
+      "category": "stalker",
+      "name": "pintereststalk",
+      "alias": [
+        "pinterestid",
+        "stalkpinterest",
+        "stalkpin"
+      ],
+      "description": "Melihat informasi lengkap akun Pinterest berdasarkan username.",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/stalker/robloxstalk.js",
+      "category": "stalker",
+      "name": "robloxstalk",
+      "alias": [
+        "rblxstalk",
+        "rbxstalk",
+        "stalkroblox",
+        "stalkrbx"
+      ],
+      "description": "Stalk akun Roblox berdasarkan username",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/stalker/stalkml.js",
+      "category": "stalker",
+      "name": "stalkml",
+      "alias": [
+        "mlstalk",
+        "ceknickml",
+        "nickml"
+      ],
+      "description": "Mengetahui nama/nickname akun Mobile Legends berdasarkan ID dan Server.",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/stalker/ytstalk.js",
+      "category": "stalker",
+      "name": "ytstalk",
+      "alias": [
+        "youtubestalk",
+        "stalkyt"
+      ],
+      "description": "Stalk channel YouTube",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/sticker/reverse.js",
+      "category": "sticker",
+      "name": "reverse",
+      "alias": [
+        "rev",
+        "terbalik"
+      ],
+      "description": "Membalik video/audio (reverse)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/sticker/smeme.js",
+      "category": "sticker",
+      "name": "smeme",
+      "alias": [
+        "memesticker"
+      ],
+      "description": "Membuat sticker meme dari gambar",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/sticker/stickerpack.js",
+      "category": "sticker",
+      "name": "stickerpack",
+      "alias": [],
+      "description": "Convert foto/video (reply, atau beberapa foto yang baru dikirim) jadi sticker",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/sticker/volume.js",
+      "category": "sticker",
+      "name": "volume",
+      "alias": [
+        "vol",
+        "volumeup",
+        "volumedown"
+      ],
+      "description": "Mengatur volume audio/video (naik/turunin)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/sticker/watermark.js",
+      "category": "sticker",
+      "name": "watermark",
+      "alias": [
+        "wm"
+      ],
+      "description": "Menambahkan watermark teks ke gambar/video",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/a2uidemo.js",
+      "category": "tools",
+      "name": "a2uidemo",
+      "alias": [
+        "uidemo",
+        "a2ui-demo"
+      ],
+      "description": "Demo widget interaktif A2UI (card, checkbox, form, button)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/afterread.js",
+      "category": "tools",
+      "name": "afterread",
+      "alias": [],
+      "description": "Mengirim pesan teks yang akan hancur beberapa detik setelah dibaca",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/alert2.js",
+      "category": "tools",
+      "name": "alert2",
+      "alias": [
+        "reminder"
+      ],
+      "description": "Membuat pengingat interaktif dengan timer HTML",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/alultimate.js",
+      "category": "tools",
+      "name": "alultimate",
+      "alias": [
+        "purestatus"
+      ],
+      "description": "Convert document/link to image/video HD (Anti-Buffering) v2",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/amprem-login.js",
+      "category": "tools",
+      "name": "amprem-login",
+      "alias": [
+        "amplogin",
+        "amlogin"
+      ],
+      "description": "Mengirim pemicu login/email Amprem ke target.",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/amprem-verif.js",
+      "category": "tools",
+      "name": "amprem-verif",
+      "alias": [
+        "ampverif",
+        "amverif"
+      ],
+      "description": "Memverifikasi tautan Amprem berdasarkan email yang sebelumnya didaftarkan.",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/antide.js",
+      "category": "tools",
+      "name": "antide",
+      "alias": [
+        "ad",
+        "recall"
+      ],
+      "description": "Memunculkan isi pesan asli (teks/gambar/video/sticker) yang sudah dihapus, diambil dari pesan orang yang me-reply pesan tersebut",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/baileys.js",
+      "category": "tools",
+      "name": "baileys",
+      "alias": [
+        "infobaileys",
+        "whatbaileys",
+        "aboutbaileys"
+      ],
+      "description": "Penjelasan singkat + kelebihan/kekurangan Baileys atau fork-nya (npm package apa aja)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/cekidch.js",
+      "category": "tools",
+      "name": "cekidch",
+      "alias": [
+        "idch",
+        "channelid",
+        "infoch",
+        "channelinfo"
+      ],
+      "description": "Cek ID dan info lengkap channel dari link",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/cekidch2.js",
+      "category": "tools",
+      "name": "cekidch2",
+      "alias": [
+        "idch2",
+        "channelinfo2",
+        "infoch2"
+      ],
+      "description": "Cek ID dan info channel dari link, ditampilkan sebagai kartu interaktif (A2UI)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/cekidgc2.js",
+      "category": "tools",
+      "name": "cekidgc2",
+      "alias": [
+        "idgc2",
+        "groupinfo2",
+        "infogc2"
+      ],
+      "description": "Cek ID dan info grup, ditampilkan sebagai kartu interaktif (A2UI)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/ceknomor.js",
+      "category": "tools",
+      "name": "ceknomor",
+      "alias": [
+        "cekwa",
+        "cekno",
+        "isnomor"
+      ],
+      "description": "Cek apakah nomor WhatsApp aktif/terdaftar",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/cekpolusi.js",
+      "category": "tools",
+      "name": "cekpolusi",
+      "alias": [
+        "airquality",
+        "polusi",
+        "aqi"
+      ],
+      "description": "Cek kualitas udara dan tingkat polusi berdasarkan nama kota menggunakan API publik",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/ceksuhu.js",
+      "category": "tools",
+      "name": "ceksuhu",
+      "alias": [
+        "suhu"
+      ],
+      "description": "Cek suhu dan cuaca suatu kota menggunakan wttr.in",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/cjstoesm.js",
+      "category": "tools",
+      "name": "cjstoesm",
+      "alias": [
+        "cjs2esm",
+        "cjsconvert"
+      ],
+      "description": "Convert CommonJS ke ESM dengan auto pluginConfig",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/colongsw.js",
+      "category": "tools",
+      "name": "colongsw",
+      "alias": [
+        "ambilsw"
+      ],
+      "description": "Ambil SW khusus yang mention grup",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/converter.js",
+      "category": "tools",
+      "name": "converter",
+      "alias": [
+        "cvt"
+      ],
+      "description": "Konversi file dari URL ke format lain (PNG, JPG, PDF, WEBP, dll)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/delpp.js",
+      "category": "tools",
+      "name": "delpp",
+      "alias": [
+        "delprofilebot",
+        "delppbot",
+        "hapusppbot"
+      ],
+      "description": "Menghapus foto profil bot",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/esmtocjs.js",
+      "category": "tools",
+      "name": "esmtocjs",
+      "alias": [
+        "esm2cjs",
+        "esmconvert"
+      ],
+      "description": "Convert ESM (ES Modules) ke CommonJS",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/getpaste.js",
+      "category": "tools",
+      "name": "getpaste",
+      "alias": [
+        "pastebin",
+        "getpb"
+      ],
+      "description": "Ambil konten dari Pastebin",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/hitungwrmlbb.js",
+      "category": "tools",
+      "name": "hitungwrmlbb",
+      "alias": [
+        "wrml",
+        "wrmlbb",
+        "winrate"
+      ],
+      "description": "Hitung kebutuhan win tanpa lose untuk mencapai target win rate di Mobile Legends.",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/hostmedia.js",
+      "category": "tools",
+      "name": "hostmedia",
+      "alias": [
+        "serverhostmedia",
+        "hostmed"
+      ],
+      "description": "Nampilin daftar server host media beserta batas maksimalnya",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/botcalc.js",
+      "category": "tools",
+      "name": "botcalc",
+      "alias": [
+        "ccalc",
+        "calchtml"
+      ],
+      "description": "Kalkulator Interaktif berbasis HTML Widget",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/imagepoll.js",
+      "category": "tools",
+      "name": "imagepoll",
+      "alias": [
+        "pollimg",
+        "imgpoll"
+      ],
+      "description": "Membuat polling interaktif berbasis banyak gambar menggunakan URL",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/imagepollch.js",
+      "category": "tools",
+      "name": "imagepollch",
+      "alias": [
+        "pollch",
+        "imgpollch"
+      ],
+      "description": "Membuat polling interaktif berbasis gambar khusus untuk dikirim ke Saluran (Newsletter)",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/imgtoprompt.js",
+      "category": "tools",
+      "name": "imgtoprompt",
+      "alias": [
+        "imagetoprompt"
+      ],
+      "description": "Mengubah gambar menjadi prompt AI",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/ipwho.js",
+      "category": "tools",
+      "name": "ipwho",
+      "alias": [
+        "iplookup",
+        "ipinfo"
+      ],
+      "description": "Lookup informasi IP address",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/kalkulatormbg.js",
+      "category": "tools",
+      "name": "kalkulatormbg",
+      "alias": [
+        "kkmbg"
+      ],
+      "description": "Hitung durasi dan perbandingan dana Makan Bergizi Gratis (MBG)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/latex.js",
+      "category": "tools",
+      "name": "latex",
+      "alias": [
+        "rumus"
+      ],
+      "description": "Render ekspresi matematika (LaTeX) jadi gambar rumus, dikirim sebagai media message standar",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/lookup.js",
+      "category": "tools",
+      "name": "lookup",
+      "alias": [
+        "dnslookup",
+        "dns",
+        "whois"
+      ],
+      "description": "DNS Lookup untuk domain",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/lottie.js",
+      "category": "tools",
+      "name": "lottie",
+      "alias": [],
+      "description": "Mengirim stiker Lottie khusus WhatsApp Beta via eval",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/npmsearch-dl.js",
+      "category": "tools",
+      "name": "npmsearch-dl",
+      "alias": [
+        "npmdl",
+        "npmtgz"
+      ],
+      "description": "Download file .tgz package NPM langsung",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/npmsearch-get.js",
+      "category": "tools",
+      "name": "npmsearch-get",
+      "alias": [
+        "npmget",
+        "getnpm"
+      ],
+      "description": "Lihat detail package NPM + link download",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/pairedmedia.js",
+      "category": "tools",
+      "name": "pairedmedia",
+      "alias": [
+        "pmedia",
+        "sendalbum"
+      ],
+      "description": "Mengirim gambar dan video yang ditautkan (Paired Media).",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/phisingataubukan.js",
+      "category": "tools",
+      "name": "phisingataubukan",
+      "alias": [
+        "cekphising",
+        "checkphishing",
+        "webphishing"
+      ],
+      "description": "Cek apakah sebuah link URL merupakan web phising/berbahaya atau aman.",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/piano.js",
+      "category": "tools",
+      "name": "piano",
+      "alias": [
+        "htmlpiano",
+        "pianowidget",
+        "virtualpiano"
+      ],
+      "description": "Menampilkan Widget Piano HTML Interaktif di WhatsApp",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/ptv.js",
+      "category": "tools",
+      "name": "ptv",
+      "alias": [
+        "pvideo",
+        "circlevideo"
+      ],
+      "description": "Kirim video sebagai PTV (circle video)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/remix.js",
+      "category": "tools",
+      "name": "remix",
+      "alias": [
+        "loadfrom",
+        "rebuild"
+      ],
+      "description": "Round-trip edit — reply pesan interaktif (Button/ButtonV2/Carousel/AIRich) hasil bot lalu rekonstruksi via loadFrom()",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/removebg.js",
+      "category": "tools",
+      "name": "removebg",
+      "alias": [
+        "rmbg",
+        "nobg",
+        "hapusbg"
+      ],
+      "description": "Menghapus background gambar",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/setname.js",
+      "category": "tools",
+      "name": "setname",
+      "alias": [
+        "setbotnama"
+      ],
+      "description": "Mengubah nama profil bot",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/setpp.js",
+      "category": "tools",
+      "name": "setpp",
+      "alias": [
+        "setprofilebot",
+        "setppbot",
+        "setfotobot"
+      ],
+      "description": "Mengubah foto profil bot",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/ssweb.js",
+      "category": "tools",
+      "name": "ssweb",
+      "alias": [
+        "screenshot",
+        "ss",
+        "webss"
+      ],
+      "description": "Screenshot website",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/stalkig.js",
+      "category": "tools",
+      "name": "stalkig",
+      "alias": [
+        "iginfo",
+        "profilig"
+      ],
+      "description": "Stalk info profil Instagram",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/stikertele.js",
+      "category": "tools",
+      "name": "stikertele",
+      "alias": [
+        "spiderman"
+      ],
+      "description": "Menampilkan informasi paket stiker Telegram bertema Spider-Man dan Naruto",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/swhd.js",
+      "category": "tools",
+      "name": "swhd",
+      "alias": [
+        "tovn",
+        "unwrapdoc",
+        "doc2media"
+      ],
+      "description": "Balikin document (video/gambar/sticker/audio yang dikirim sebagai file) jadi media aslinya",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/tempmail.js",
+      "category": "tools",
+      "name": "tempmail",
+      "alias": [
+        "tmpmail",
+        "tmp",
+        "trashmail"
+      ],
+      "description": "Buat email sementara & cek inbox",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/toaudio.js",
+      "category": "tools",
+      "name": "toaudio",
+      "alias": [
+        "tomp3",
+        "videotoaudio",
+        "extractaudio"
+      ],
+      "description": "Mengubah video/voice note menjadi audio MP3",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/tofile.js",
+      "category": "tools",
+      "name": "tofile",
+      "alias": [
+        "totxt",
+        "txt2file",
+        "text2file"
+      ],
+      "description": "Ubah teks menjadi file, nama file bisa diatur sendiri",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/translate.js",
+      "category": "tools",
+      "name": "translate",
+      "alias": [
+        "tr",
+        "terjemah"
+      ],
+      "description": "Terjemahkan teks ke bahasa lain",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/txt2qr.js",
+      "category": "tools",
+      "name": "txt2qr",
+      "alias": [
+        "texttoqr",
+        "qrcreate"
+      ],
+      "description": "Generate QR code dari teks",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/typewriter.js",
+      "category": "tools",
+      "name": "typewriter",
+      "alias": [
+        "stream",
+        "streamtext",
+        "ngetik"
+      ],
+      "description": "Demo efek streaming/mengetik — satu pesan teks diedit bertahap pakai fitur native WhatsApp message edit (protocolMessage type 14), tanpa reply/quote dan tanpa tag AI Bot.",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/videotranscribe.js",
+      "category": "tools",
+      "name": "videotranscribe",
+      "alias": [
+        "video-transcribe",
+        "transkripvideo"
+      ],
+      "description": "Transkrip video dari URL menjadi teks (YouTube, mp4, dll)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/weather2.js",
+      "category": "tools",
+      "name": "weather2",
+      "alias": [
+        "cuaca2",
+        "forecast"
+      ],
+      "description": "Perkiraan cuaca 5 hari ke depan dalam bentuk carousel",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/web2apk.js",
+      "category": "tools",
+      "name": "web2apk",
+      "alias": [
+        "website2apk",
+        "webtoapk"
+      ],
+      "description": "Membuat aplikasi Android APK dari website",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tools/yumnf.js",
+      "category": "tools",
+      "name": "yumnf",
+      "alias": [
+        "nf",
+        "netflix",
+        "nftoken"
+      ],
+      "description": "Generate Netflix Premium Token (NfToken)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tts/ttselon.js",
+      "category": "tts",
+      "name": "ttselon",
+      "alias": [
+        "elontts",
+        "ttselonmusk"
+      ],
+      "description": "Text to Speech dengan suara Elon Musk",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tts/ttseminem.js",
+      "category": "tts",
+      "name": "ttseminem",
+      "alias": [
+        "eminemtts"
+      ],
+      "description": "Text to Speech dengan suara Eminem",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tts/ttsgoku.js",
+      "category": "tts",
+      "name": "ttsgoku",
+      "alias": [
+        "gokutts"
+      ],
+      "description": "Text to Speech dengan suara Goku",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tts/ttsmickey.js",
+      "category": "tts",
+      "name": "ttsmickey",
+      "alias": [
+        "mickeytts",
+        "ttsmickeymouse"
+      ],
+      "description": "Text to Speech dengan suara Mickey Mouse",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/tts/ttsnahida.js",
+      "category": "tts",
+      "name": "ttsnahida",
+      "alias": [
+        "nahidatts"
+      ],
+      "description": "Text to Speech dengan suara Nahida",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/user/bataldaftar.js",
+      "category": "user",
+      "name": "bataldaftar",
+      "alias": [
+        "cancelreg",
+        "canceldaftar",
+        "regcancel"
+      ],
+      "description": "Batalkan sesi pendaftaran yang sedang aktif",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/user/birthday.js",
+      "category": "user",
+      "name": "birthday",
+      "alias": [
+        "bday",
+        "ultah",
+        "ulangtahun"
+      ],
+      "description": "Lihat ulang tahun member",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/user/birthdaylist.js",
+      "category": "user",
+      "name": "birthdaylist",
+      "alias": [
+        "bdaylist",
+        "listultah",
+        "ultahlist"
+      ],
+      "description": "Lihat daftar ulang tahun member",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/user/buyenergi.js",
+      "category": "user",
+      "name": "buyenergi",
+      "alias": [
+        "belienergi",
+        "purchaseenergi",
+        "buyenergy"
+      ],
+      "description": "Beli energi dengan koin (1 energi = 100 koin)",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/user/daftar.js",
+      "category": "user",
+      "name": "daftar",
+      "alias": [
+        "register",
+        "reg"
+      ],
+      "description": "Daftar sebagai user bot",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/user/energi.js",
+      "category": "user",
+      "name": "energi",
+      "alias": [
+        "myenergi",
+        "energy",
+        "limit"
+      ],
+      "description": "Cek energi user",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/user/koin.js",
+      "category": "user",
+      "name": "koin",
+      "alias": [
+        "money",
+        "cash",
+        "coins"
+      ],
+      "description": "Cek koin user",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/user/level.js",
+      "category": "user",
+      "name": "level",
+      "alias": [
+        "lvl",
+        "ceklevel"
+      ],
+      "description": "Cek level user",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/user/listdaftar.js",
+      "category": "user",
+      "name": "listdaftar",
+      "alias": [
+        "listuser",
+        "registeredusers",
+        "daftarlist"
+      ],
+      "description": "Lihat daftar user yang sudah terdaftar dengan filter dan pagination",
+      "ownerOnly": true,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/user/setbirthday.js",
+      "category": "user",
+      "name": "setbirthday",
+      "alias": [
+        "setbday",
+        "setultah",
+        "settgl"
+      ],
+      "description": "Set tanggal ulang tahun",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/user/unreg.js",
+      "category": "user",
+      "name": "unreg",
+      "alias": [
+        "unregister",
+        "hapusdaftar"
+      ],
+      "description": "Hapus data pendaftaran kamu dari bot",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    },
+    {
+      "file": "plugins/user/yum.js",
+      "category": "user",
+      "name": "yumprofile",
+      "alias": [
+        "yumprofil",
+        "yumme",
+        "yumstats",
+        "yumyp"
+      ],
+      "description": "Melihat profil user dengan HTML Aesthetic",
+      "ownerOnly": false,
+      "nsfw": false,
+      "disabled": false,
+      "reason": ""
+    }
+  ]
+}
